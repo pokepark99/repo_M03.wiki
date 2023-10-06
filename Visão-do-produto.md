@@ -1,3 +1,16 @@
-### Visão do produto
+## Visão do produto
 
-Conteudo
+#### Descrição do problema
+[Descrição do problema]
+
+#### Objetivos e benefícios do projeto
+[Objetivos e benefícios do projeto]
+
+#### Diagrama de contexto (DC)
+[Foto do Diagrama]
+
+#### Stakeholders
+[Descrição dos Stakeholders]
+
+#### Componentes funcionais e Features
+[Descrição dos Componentes funcionais, incluindo features]
