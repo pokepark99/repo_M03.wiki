@@ -1,7 +1,7 @@
 ## Visão do produto
 
 #### Descrição do problema
-Com uma grande quantidade de estudantes a se candidatarem a universidades todos os anos, é fundamental ter um sistema que gere efetivamente a residência.
+Com uma grande quantidade de estudantes a se candidatarem cada vez mais às universidades todos os anos, é fundamental ter um sistema eficiente que gere efetivamente a residência.
 
 Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que devem ser evitados. 
 
@@ -10,8 +10,11 @@ Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que 
 
 #### Objetivos e benefícios do projeto
 O desenvolvimento desta plataforma resultará nos seguintes benefícios:
+Ter um ginásio é essencial para promover e incentivar os alunos a fazerem exercicio fisico.
+
 
 [Objetivos e benefícios do projeto]
+
 
 #### Diagrama de contexto (DC)
 Diagrama de contexto do sistema:
