@@ -7,8 +7,9 @@ Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que 
 
 
 #### Objetivos e benefícios do projeto
-O desenvolvimento desta plataforma tem como objetivo alguns beneficios como:
+O desenvolvimento desta plataforma tem como alguns objetivo:
 promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos
+t
 
 [Objetivos e benefícios do projeto]
 
