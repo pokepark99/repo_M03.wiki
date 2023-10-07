@@ -9,6 +9,9 @@
 #### Diagrama de contexto (DC)
 [Foto do Diagrama]
 
+#### Atores
+[Atores e descrição]
+
 #### Stakeholders
 [Descrição dos Stakeholders]
 
