@@ -19,7 +19,7 @@ Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários d
 #### Stakeholders
 Os stakeholders de este sistema são: 
 * Clientes (estudantes, pais dos estudantes, etc.)
-* Personel da Universidade (presidente, diretor da universidade, etc.)
+* Administrativos e Funcionários da Universidade (presidente, diretor da universidade, etc.)
 * Funcionários da residência (funcionário de limpeza, recepcionista, etc.)
 
 #### Componentes funcionais e Features
