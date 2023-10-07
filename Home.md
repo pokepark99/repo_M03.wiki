@@ -1,5 +1,7 @@
 Welcome to the repo_M03 wiki!
 
+O objetivo desta Wiki é desenvolver uma solução de Software para a gestão da residência do IPCA.
+
 # RESIDÊNCIA UNIVERSITÁRIA
 
 ![image](https://github.com/pokepark99/repo_M03/assets/120483547/06287527-1504-43e8-a6ce-19ba28e54756)
