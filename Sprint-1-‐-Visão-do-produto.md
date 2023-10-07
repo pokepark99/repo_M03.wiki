@@ -24,11 +24,11 @@ Os stakeholders de este sistema são:
 * Funcionários da residência (funcionário de limpeza, recepcionista, etc.)
 
 #### Componentes funcionais e Features
-Este sistema tem 7 compenentes funcionais: 
-* **Gestão dos Quartos:** [Descrição]
-* **Gestão dos Registos/Candidaturas:** [Descrição]
+Este sistema tem 7 componentes funcionais:
+* **Gestão dos Quartos:** Irá mostrar quais os quartos disponiveis, ou seja livres, e quais estão ocupados, e por quem.
+* **Gestão dos Registos/Candidaturas:** 
 * **Gestão das Reservas/Estadias:** [Descrição]
-* **Gestão das Entradas/Saidas:** [Descrição]
+* **Gestão das Entradas/Saídas:** [Descrição]
 * **Gestão da Manutenção do Ginásio:** [Descrição]
 * **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** [Descrição]
 * **Gestão da Marcação do Ginásio:** [Descrição]
