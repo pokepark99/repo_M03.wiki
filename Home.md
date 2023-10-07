@@ -1,5 +1,3 @@
-Welcome to the repo_M03 wiki!
-
 O objetivo desta Wiki é desenvolver uma solução de Software para a gestão da residência do IPCA.
 
 # RESIDÊNCIA UNIVERSITÁRIA
