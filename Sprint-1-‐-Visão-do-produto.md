@@ -13,9 +13,9 @@ Diagrama de contexto do sistema:
 #### Atores
 Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários de Limpeza e Aluno.
 * **Recepcionista:** Está encarregue da gestão dos quartos, da gestão das candidaturas/registos dos alunos na residência, dos seus registos de entrada e saída do mesmo e por fim das reservas que os alunos podem fazer e das suas estadias. 
-* **Instrutor do Ginásio:** Tem acesso às marcações que os alunos fazem para o ginásio e trata
-* **Funcionários de Limpeza:** [Descrição]
-* **Aluno:** [Descrição]
+* **Instrutor do Ginásio:** Tem acesso às marcações que os alunos fazem para o ginásio e trata da manutenção do ginásio, verificando o estado do espaço e das máquinas.
+* **Funcionários de Limpeza:** Tratam de fazer a limpeza dos quartos dos alunos quando solicitado o seu serviço. Tratam também da lavandaria.
+* **Aluno:** 
 
 #### Stakeholders
 Os stakeholders de este sistema são: 
