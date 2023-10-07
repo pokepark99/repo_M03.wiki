@@ -15,7 +15,7 @@ Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários d
 * **Recepcionista:** Está encarregue da gestão dos quartos, da gestão das candidaturas/registos dos alunos na residência, dos seus registos de entrada e saída do mesmo e por fim das reservas que os alunos podem fazer e das suas estadias. 
 * **Instrutor do Ginásio:** Tem acesso às marcações que os alunos fazem para o ginásio e trata da manutenção do ginásio, verificando o estado do espaço e das máquinas.
 * **Funcionários de Limpeza:** Tratam de fazer a limpeza dos quartos dos alunos quando solicitado o seu serviço. Tratam também da lavandaria.
-* **Aluno:** 
+* **Aluno:** Podem reservar a sua vaga no ginásio no horário pretendido, fazendo a sua marcação. Têm acesso às suas reservas de estadias depois de feitas com o recepcionista e à sua estadia atual. Podem solicitar também os serviços de limpeza e lavandaria quando necessitados.
 
 #### Stakeholders
 Os stakeholders de este sistema são: 
