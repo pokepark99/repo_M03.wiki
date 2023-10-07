@@ -40,4 +40,7 @@ Este sistema tem 7 componentes funcionais:
 * **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** É exibido os pedidos colocados pelos alunos para para usufruírem dos serviços de limpeza e de lavandaria. Sendo o normal uma vez por semana, mostrando as datas dos antigos e dando para agendar os próximos.
 * **Gestão da Marcação do Ginásio:** Onde nos apresentam as marcações dos alunos para frequentarem o ginásio em tal dia e horário.
 
-[Descrição de features e/ou requisitos]
+
+Alguns dos features que serão implementados neste software incluem:
+* Reserva e pagamento online: Seja reservar um quarto ou serviço de limpeza, pode ser feito em lugar e a qualquer hora.
+* Interface amigável: Uma interfase organizada e intuitiva para a facil utilização dos clientes e funcionários.
