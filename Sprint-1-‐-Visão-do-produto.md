@@ -7,7 +7,7 @@
 [Objetivos e benefícios do projeto]
 
 #### Diagrama de contexto (DC)
-Diagrama de contexto do sistema
+Diagrama de contexto do sistema:
 ![image](https://github.com/pokepark99/repo_M03/assets/120483547/2a478a7f-9b6d-4417-8a76-65420bd7a03e)
 
 #### Atores
