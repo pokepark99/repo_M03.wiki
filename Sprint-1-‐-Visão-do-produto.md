@@ -6,7 +6,7 @@ Com uma grande quantidade de estudantes a se candidatarem cada vez mais às univ
 Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que devem ser evitados. 
 
 #### Objetivos e benefícios do projeto
-O desenvolvimento desta plataforma tem como alguns objetivos:
+O desenvolvimento desta plataforma tem como alguns objetivos:<br />
 -->Promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos;<br />
 -->Ter uma maior facilidade no gerenciamento das informações dos alunos para a marcação de estadias;<br />
 -->Maior flexibilidade para usar os serviços de limpeza ou lavandaria;<br />
