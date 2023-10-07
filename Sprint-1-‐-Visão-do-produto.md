@@ -1,6 +1,11 @@
 ## Visão do produto
 
 #### Descrição do problema
+Com uma grande quantidade de estudantes a se candidatarem a universidades todos os anos, é fundamental ter um sistema que gere efetivamente a residência.
+
+Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que devem ser evitados. 
+
+
 [Descrição do problema]
 
 #### Objetivos e benefícios do projeto
