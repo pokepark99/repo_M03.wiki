@@ -31,6 +31,6 @@ Este sistema tem 7 componentes funcionais:
 * **Gestão das Entradas/Saídas:** Apresenta-nos todos os registos, sejam eles de entrada ou saída dos alunos residentes.
 * **Gestão da Manutenção do Ginásio:** Onde é nos mostrado os pedidos de manutenção para o ginásio, seja para as máquinas ou para o espaço. Apresenta-nos os antigos pedidos e os atuais.
 * **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** É exibido os pedidos colocados pelos alunos para para usufruírem dos serviços de limpeza e de lavandaria. Sendo o normal uma vez por semana, mostrando as datas dos antigos e dando para agendar os próximos.
-* **Gestão da Marcação do Ginásio:** Onde nos apresentam as marcações dos alunos para frequentarem o ginásio em tal dia e horário
+* **Gestão da Marcação do Ginásio:** Onde nos apresentam as marcações dos alunos para frequentarem o ginásio em tal dia e horário.
 
 [Descrição de features e/ou requisitos]
