@@ -6,8 +6,6 @@ Com uma grande quantidade de estudantes a se candidatarem cada vez mais às univ
 Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que devem ser evitados. 
 
 
-[Descrição do problema]
-
 #### Objetivos e benefícios do projeto
 O desenvolvimento desta plataforma resultará nos seguintes benefícios:
 Ter um ginásio é essencial para promover e incentivar os alunos a fazerem exercicio fisico.
