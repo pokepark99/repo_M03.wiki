@@ -7,7 +7,7 @@
 [Objetivos e benefícios do projeto]
 
 #### Diagrama de contexto (DC)
-[Foto do Diagrama]
+![image](https://github.com/pokepark99/repo_M03/assets/120483547/0c7dbbc2-01b4-486e-bf29-3036ed9891d1)
 
 #### Atores
 Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários de Limpeza e Aluno
