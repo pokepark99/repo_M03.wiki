@@ -30,7 +30,7 @@ Os stakeholders de este sistema são:
 * Administrativos e Funcionários da Universidade (presidente, diretor da universidade, etc.)
 * Funcionários da residência (funcionário de limpeza, recepcionista, etc.)
 
-#### Componentes funcionais e Features
+#### Componentes funcionais
 Este sistema tem 7 componentes funcionais:
 * **Gestão dos Quartos:** Irá mostrar quais os quartos disponíveis, ou seja livres, quais estão ocupados e por quem.
 * **Gestão dos Registos/Candidaturas:** Onde nos dá acesso a todas as candidaturas/registos de todos os alunos residentes naquela residência.
@@ -40,7 +40,7 @@ Este sistema tem 7 componentes funcionais:
 * **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** É exibido os pedidos colocados pelos alunos para para usufruírem dos serviços de limpeza e de lavandaria. Sendo o normal uma vez por semana, mostrando as datas dos antigos e dando para agendar os próximos.
 * **Gestão da Marcação do Ginásio:** Onde nos apresentam as marcações dos alunos para frequentarem o ginásio em tal dia e horário.
 
-
+#### Features
 Alguns dos features que serão implementados neste software incluem:
 * Reserva e pagamento online: Seja reservar um quarto ou serviço de limpeza, pode ser feito em lugar e a qualquer hora.
 * Interface amigável: Uma interfase organizada e intuitiva para a facil utilização dos clientes e funcionários.
