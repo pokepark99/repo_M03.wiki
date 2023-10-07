@@ -9,6 +9,8 @@ Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que 
 [Descrição do problema]
 
 #### Objetivos e benefícios do projeto
+O desenvolvimento desta plataforma resultará nos seguintes benefícios:
+
 [Objetivos e benefícios do projeto]
 
 #### Diagrama de contexto (DC)
