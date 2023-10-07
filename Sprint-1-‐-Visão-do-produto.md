@@ -7,8 +7,9 @@ Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que 
 
 #### Objetivos e benefícios do projeto
 O desenvolvimento desta plataforma tem como alguns objetivos:
-promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos
-ter uma maior facilidade no gerenciamento das informações dos alunos.
+Promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos;
+Ter uma maior facilidade no gerenciamento das informações dos alunos em termos de facilidade de reservar as estadias e marcação de qualquer tipo de serviços;
+
 
 
 #### Diagrama de contexto (DC)
