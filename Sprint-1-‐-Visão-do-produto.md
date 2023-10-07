@@ -25,12 +25,12 @@ Os stakeholders de este sistema são:
 
 #### Componentes funcionais e Features
 Este sistema tem 7 componentes funcionais:
-* **Gestão dos Quartos:** Irá mostrar quais os quartos disponiveis, ou seja livres, e quais estão ocupados, e por quem.
-* **Gestão dos Registos/Candidaturas:** 
-* **Gestão das Reservas/Estadias:** [Descrição]
-* **Gestão das Entradas/Saídas:** [Descrição]
-* **Gestão da Manutenção do Ginásio:** [Descrição]
-* **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** [Descrição]
-* **Gestão da Marcação do Ginásio:** [Descrição]
+* **Gestão dos Quartos:** Irá mostrar quais os quartos disponíveis, ou seja livres, quais estão ocupados e por quem.
+* **Gestão dos Registos/Candidaturas:** Onde nos dá acesso a todas as candidaturas/registos de todos os alunos residentes naquela residência.
+* **Gestão das Reservas/Estadias:** Mostra nos todas as reservas feitas para o período escolar, período de verão ou mesmo curta estadia, e as estadias atuais dos alunos.
+* **Gestão das Entradas/Saídas:** Apresenta nos todos os registos seja de entrada ou saída dos alunos residentes.
+* **Gestão da Manutenção do Ginásio:** Onde é nos mostrado os pedidos de manutenção para o ginásio, seja para as máquinas ou para o espaço. Apresenta nos os antigos pedidos e os atuais.
+* **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** É exibido os pedidos colocados pelos alunos para para usufruírem do serviço de Limpeza, e de lavandaria também. Sendo o normal uma vez por semana, mostrando as datas dos antigos e dando para agendar os próximos.
+* **Gestão da Marcação do Ginásio:** Onde nos apresentam as marcações dos alunos para frequentarem o ginásio em tal dia e horário
 
 [Descrição de features e/ou requisitos]
