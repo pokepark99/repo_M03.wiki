@@ -10,7 +10,7 @@ O desenvolvimento desta plataforma tem como alguns objetivos:<br />
 -->Promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos;<br />
 -->Ter uma maior facilidade no gerenciamento das informações dos alunos para a marcação de estadias;<br />
 -->Maior flexibilidade para usar os serviços de limpeza ou lavandaria;<br />
---> Maior controle sobre a entrada e saída dos alunos residentes da residencia;<br />
+--> Maior controle sobre a entrada e saída dos alunos residentes da residência;<br />
 
 
 #### Diagrama de contexto (DC)
