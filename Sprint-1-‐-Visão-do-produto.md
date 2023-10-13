@@ -12,7 +12,7 @@ O desenvolvimento desta plataforma tem como alguns objetivos:<br />
 -->Maior flexibilidade para usar os serviços de limpeza ou lavandaria;<br />
 --> Maior controle sobre a entrada e saída dos alunos residentes da residencia;<br />
 
-
+ 
 #### Diagrama de contexto (DC)
 Diagrama de contexto do sistema:
 ![image](https://github.com/pokepark99/repo_M03/assets/120483547/2a478a7f-9b6d-4417-8a76-65420bd7a03e)
@@ -28,7 +28,7 @@ Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários d
 Os stakeholders de este sistema são: 
 * Clientes (estudantes, pais dos estudantes, etc.)
 * Administrativos e Funcionários da Universidade (presidente, diretor da universidade, etc.)
-* Funcionários da residência (funcionário de limpeza, recepcionista, etc.)
+* Funcionários da residência (funcionário de limpeza, recepcionista, etc.) 
 
 #### Componentes funcionais
 Este sistema tem 7 componentes funcionais:
