@@ -15,7 +15,7 @@ O desenvolvimento desta plataforma tem como alguns objetivos:<br />
  
 #### Diagrama de contexto (DC)
 Diagrama de contexto do sistema:
-![image](https://github.com/pokepark99/repo_M03/assets/120483547/2a478a7f-9b6d-4417-8a76-65420bd7a03e)
+![image](image.png)
 
 #### Atores
 Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários de Limpeza e Aluno.
