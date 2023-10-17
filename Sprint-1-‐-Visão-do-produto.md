@@ -10,7 +10,7 @@ O desenvolvimento desta plataforma tem como alguns objetivos:<br />
 -->Promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos;<br />
 -->Ter uma maior facilidade no gerenciamento das informações dos alunos para a marcação de estadias;<br />
 -->Maior flexibilidade para usar os serviços de limpeza ou lavandaria;<br />
---> Maior controle sobre a entrada e saída dos alunos residentes da residência;<br />
+-->Maior controle sobre a entrada e saída dos alunos residentes da residência;<br />
 
  
 #### Diagrama de contexto (DC)
@@ -18,10 +18,9 @@ Diagrama de contexto do sistema:
 ![image](image.png)
 
 #### Atores
-Este sistema tem 4 atores: Recepcionista, Instrutor do Ginásio, Funcionários de Limpeza e Aluno.
-* **Recepcionista:** Está encarregue da gestão dos quartos, da gestão das candidaturas/registos dos alunos na residência, dos seus registos de entrada e saída do mesmo e por fim das reservas que os alunos podem fazer e das suas estadias. 
-* **Instrutor do Ginásio:** Tem acesso às marcações que os alunos fazem para o ginásio e trata da manutenção do ginásio, verificando o estado do espaço e das máquinas.
-* **Funcionários de Limpeza:** Tratam de fazer a limpeza dos quartos dos alunos quando solicitado o seu serviço. Tratam também da lavandaria.
+Este sistema tem 3 atores: Recepcionista, Funcionários de Limpeza e Aluno.
+* **Recepcionista:** Está encarregue da gestão dos quartos, da gestão das entradas e saídas dos alunos nos respetivos quartos, da gestão das candidaturas (ou registos) dos alunos na residência, e com elas as suas estadias e se o aluno quiser reservas. Tem acesso também às marcações para a ultilização do espaço do ginásio feitas pelos alunos e faz a gestão da respetiva manutenção do ginásio.
+* **Funcionários de Limpeza:** Tratam de fazer a limpeza dos quartos dos alunos quando solicitado o seu serviço e também da lavandaria.
 * **Aluno:** Podem reservar a sua vaga no ginásio no horário pretendido, fazendo a sua marcação. Têm acesso às suas reservas de estadias depois de feitas com o recepcionista e à sua estadia atual. Podem solicitar também os serviços de limpeza e lavandaria quando necessitados.
 
 #### Stakeholders
@@ -32,13 +31,10 @@ Os stakeholders de este sistema são:
 
 #### Componentes funcionais
 Este sistema tem 7 componentes funcionais:
-* **Gestão dos Quartos:** Irá mostrar quais os quartos disponíveis, ou seja livres, quais estão ocupados e por quem.
-* **Gestão dos Registos/Candidaturas:** Onde nos dá acesso a todas as candidaturas/registos de todos os alunos residentes naquela residência.
-* **Gestão das Reservas/Estadias:** Mostra-nos todas as reservas feitas para o período escolar, período de verão ou mesmo curta estadia, e as estadias atuais dos alunos.
-* **Gestão das Entradas/Saídas:** Apresenta-nos todos os registos, sejam eles de entrada ou saída dos alunos residentes.
-* **Gestão da Manutenção do Ginásio:** Onde é nos mostrado os pedidos de manutenção para o ginásio, seja para as máquinas ou para o espaço. Apresenta-nos os antigos pedidos e os atuais.
-* **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** É exibido os pedidos colocados pelos alunos para para usufruírem dos serviços de limpeza e de lavandaria. Sendo o normal uma vez por semana, mostrando as datas dos antigos e dando para agendar os próximos.
-* **Gestão da Marcação do Ginásio:** Onde nos apresentam as marcações dos alunos para frequentarem o ginásio em tal dia e horário.
+* **Gestão dos Quartos/ Saida e Entrada:** Irá mostrar quais os quartos disponíveis, ou seja livres, quais estão ocupados e por quem ao rececionista e o registo das entradas e saidas de todos os alunos nos seus respetivos quartos.
+* **Gestão das Candidaturas/ Reservas e Estadias:** Dá acesso ao rececionista a informação de todas as candidaturas dos alunos residentes naquela residência, a todas as estadias em dia e às reservas existentes feitas para o periodo escolar, periodo de verão ou mesmo curtas estadias. Já os alunos têm acesso às suas reservas, e à atual situação da sua estadia.
+* **Gestão da Manutenção do Ginásio/Marcações para a utilização do espaço:** É mostrado ao rececionista as marcações feitas pelos alunos para a frenquentação do espaço, tendo o registo das marcações atuais, antigas e futuras. Onde é feito os pedidos de manutenção do ginásio quando o rececionista vir que é necessário. LOcal onde os alunos reservem um horário para utilizarem o espaço.
+* **Gestão da Marcação dos serviços de Limpeza e Lavandaria:** É exibido os pedidos colocados pelos alunos para  usufruírem dos serviços de limpeza e de lavandaria aos funcionários de Limpeza, estes têm acesso a todos os registos feitos pelos alunos, sendo antigos,atuais ou futuros. Os alunos têm a possibilidade de fazer as suas marcações, seja para serviços de limpeza seja para lavandaria.
 
 #### Features
 Alguns dos features que serão implementados neste software incluem:
