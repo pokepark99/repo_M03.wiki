@@ -17,7 +17,7 @@ Para isso usamos um diagrama de classes UML para capturar as entidades de negóc
 ### Diagrama
 Diagrama UML que representa as entidades do negócio.
  
- ![Diagrama UML](DiagramaUML.png)
+ ![DiagramaUML](DiagramaUML-1.png)
 
 ### Definições
 
