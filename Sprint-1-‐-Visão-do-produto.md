@@ -29,11 +29,7 @@ Os stakeholders de este sistema são:
 * Administrativos e Funcionários da Universidade (presidente, diretor da universidade, etc.)
 * Funcionários da residência (funcionário de limpeza, recepcionista, etc.) 
 
-
-### Componentes Funcionais
-Este sistema tem 7 componentes funcionais:
-=======
-#### Componentes funcionais
+## Componentes funcionais
 Este sistema tem 4 componentes funcionais:
 
 * **Gestão dos Quartos/ Saida e Entrada:** Irá mostrar quais os quartos disponíveis, ou seja livres, quais estão ocupados e por quem ao rececionista e o registo das entradas e saidas de todos os alunos nos seus respetivos quartos.
