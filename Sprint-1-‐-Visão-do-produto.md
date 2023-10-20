@@ -1,11 +1,11 @@
-## Visão do produto
+# Visão do Produto
 
-#### Descrição do problema
+## Descrição do Problema
 Com uma grande quantidade de estudantes a se candidatarem cada vez mais às universidades todos os anos, é fundamental ter um sistema eficiente que gere efetivamente a residência.
 
 Esta plataforma foi desenvolvida tendo em conta alguns potenciais problemas que devem ser evitados. 
 
-#### Objetivos e benefícios do projeto
+## Objetivos e benefícios do Projeto
 O desenvolvimento desta plataforma tem como alguns objetivos:<br />
 -->Promover e incentivar exercício físico, tendo um ginásio sempre aberto aos seus alunos;<br />
 -->Ter uma maior facilidade no gerenciamento das informações dos alunos para a marcação de estadias;<br />
@@ -13,23 +13,23 @@ O desenvolvimento desta plataforma tem como alguns objetivos:<br />
 -->Maior controle sobre a entrada e saída dos alunos residentes da residência;<br />
 
  
-#### Diagrama de contexto (DC)
+## Diagrama de Contexto (DC)
 Diagrama de contexto do sistema:
 ![image](image.png)
 
-#### Atores
+## Atores
 Este sistema tem 3 atores: Recepcionista, Funcionários de Limpeza e Aluno.
 * **Recepcionista:** Está encarregue da gestão dos quartos, da gestão das entradas e saídas dos alunos nos respetivos quartos, da gestão das candidaturas (ou registos) dos alunos na residência, e com elas as suas estadias e se o aluno quiser reservas. Tem acesso também às marcações para a ultilização do espaço do ginásio feitas pelos alunos e faz a gestão da respetiva manutenção do ginásio.
 * **Funcionários de Limpeza:** Tratam de fazer a limpeza dos quartos dos alunos quando solicitado o seu serviço e também da lavandaria.
 * **Aluno:** Podem reservar a sua vaga no ginásio no horário pretendido, fazendo a sua marcação. Têm acesso às suas reservas de estadias depois de feitas com o recepcionista e à sua estadia atual. Podem solicitar também os serviços de limpeza e lavandaria quando necessitados.
 
-#### Stakeholders
+## Stakeholders
 Os stakeholders de este sistema são: 
 * Clientes (estudantes, pais dos estudantes, etc.)
 * Administrativos e Funcionários da Universidade (presidente, diretor da universidade, etc.)
 * Funcionários da residência (funcionário de limpeza, recepcionista, etc.) 
 
-#### Componentes funcionais
+### Componentes Funcionais
 Este sistema tem 7 componentes funcionais:
 * **Gestão dos Quartos/ Saida e Entrada:** Irá mostrar quais os quartos disponíveis, ou seja livres, quais estão ocupados e por quem ao rececionista e o registo das entradas e saidas de todos os alunos nos seus respetivos quartos.
 * **Gestão das Candidaturas/ Reservas e Estadias:** Dá acesso ao rececionista a informação de todas as candidaturas dos alunos residentes naquela residência, a todas as estadias em dia e às reservas existentes feitas para o periodo escolar, periodo de verão ou mesmo curtas estadias. Já os alunos têm acesso às suas reservas, e à atual situação da sua estadia.
