@@ -17,7 +17,7 @@ Para isso usamos um diagrama de classes UML para capturar as entidades de negóc
 ### Diagrama
 Diagrama UML que representa as entidades do negócio.
  
- ![DiagramaUML](DiagramaUML-1.png)
+![Diagrama UML](<Diagrama UML.png>)
 
 ### Definições
 
@@ -25,9 +25,10 @@ Diagrama UML que representa as entidades do negócio.
 * **Pedido de reserva de estadia:** [Descrição]
 * **Aprovado:** [Descrição]
 * **Reserva ginásio:** [Descrição] 
+* **Check-in:** [Descrição]
 * **Check-out:** [Descrição]
 * **Quarto:** [Descrição]
-* **Serviços de Limpeza e Lavandaria:** [Descrição]
+* **Pedido de Limpeza ou Lavandaria:** [Descrição]
 * **Confirmado:** [Descrição]
 
 
