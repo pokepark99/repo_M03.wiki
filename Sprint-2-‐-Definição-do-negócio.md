@@ -21,15 +21,15 @@ Diagrama UML que representa as entidades do negócio.
 
 ### Definições
 
-* **Aluno:** [Descrição]
-* **Pedido de reserva de estadia:** [Descrição]
-* **Aprovado:** [Descrição]
-* **Reserva ginásio:** [Descrição] 
+* **Aluno:** Representa o aluno que vai alugar um quarto na residência.
+* **Pedido de reserva de estadia:** O pedido que indica quando e por quanto tempo o aluno quer alugar um quarto na residência. 
+* **Aprovado:** Indica o estado do pedido de reserva da estadia, indicado se ele foi aceite ou não.
+* **Reserva ginásio:**  Indica a reserva de um tempo no ginásio, feito por um aluno.
 * **Check-in:** [Descrição]
 * **Check-out:** [Descrição]
 * **Quarto:** [Descrição]
 * **Pedido de Limpeza ou Lavandaria:** [Descrição]
-* **Confirmado:** [Descrição]
+* **Confirmado:** Indica o estado do pedido de limpeza ou lavandaria, indicado se ele foi aceite ou não.
 
 
 
