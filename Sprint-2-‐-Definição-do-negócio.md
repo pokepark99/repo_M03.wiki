@@ -11,8 +11,8 @@ No segundo diagrama, o aluno inicia o processo ao fazer um pedido na limpeza/lav
 ## Modelagem dos Processos de Negócios
 
 ![Alt text](image-6.png)
-![Alt text](image-5.png)
-![Alt text](image-4.png)
+![Alt text](image-9.png)
+![Alt text](image-10.png)
 
 ## Modelo de Dominio
 
