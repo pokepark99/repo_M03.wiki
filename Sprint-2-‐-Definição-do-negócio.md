@@ -8,6 +8,7 @@ No primeiro diagrama, o aluno inicia o processo ao fazer um pedido na limpeza/la
 ## Modelagem dos Processos de Negócios
 ![Alt text](image-5.png)
 ![Alt text](image-4.png)
+![Alt text](image-6.png)
 ## Modelo de Dominio
 
 Este modelo auxilia as partes interessadas a ter uma melhor perceção do domínio do sistema.
