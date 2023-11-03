@@ -3,7 +3,7 @@
 ## Modelos Caso de Uso
 
 ### Gestão dos Quartos / Saídas e entradas Use cases (UC1.#)
-![Alt text](image-14.png)
+![Alt text](image-16.png)
 
 Breve descrição dos casos de uso a ser implementados:
  * **UC1.01 --Verificar Registo das saidas e entradas:** [Descrição]
