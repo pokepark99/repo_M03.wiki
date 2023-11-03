@@ -15,8 +15,7 @@ O desenvolvimento desta plataforma tem como alguns objetivos:<br />
  
 ## Diagrama de Contexto (DC)
 Diagrama de contexto do sistema:
-![image](image.png)
-
+![Alt text](image-20.png)
 ## Atores
 Este sistema tem 3 atores: Recepcionista, Funcionários de Limpeza e Aluno.
 * **Recepcionista:** Está encarregue da gestão dos quartos, da gestão das entradas e saídas dos alunos nos respetivos quartos, da gestão das candidaturas (ou registos) dos alunos na residência, e com elas as suas estadias e se o aluno quiser reservas. Tem acesso também às marcações para a ultilização do espaço do ginásio feitas pelos alunos e faz a gestão da respetiva manutenção do ginásio.
