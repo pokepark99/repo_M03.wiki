@@ -18,9 +18,11 @@ Breve descrição dos casos de uso a ser implementados:
 {Caso uso 3}[Descrição]
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
-![Caso de Uso 4](CasoUso4.png)
-* **Faz pedido para limpeza:** [Descrição]
-* **Faz pedido para lavandaria:** [Descrição]
+![Caso de Uso 4](CasoUso4-1.png)
+* **Faz Pedido de Limpeza:** [Descrição]
+* **Faz Pedido de Lavandaria:** [Descrição]
+* **Faz Limpeza/Lavandaria:** [Descrição]
+* **Atualizar Estado dos Pedidos:** [Descrição]
 * **Consultar Pedidos de Limpeza:** [Descrição]
 * **Consultar Pedidos de Lavandaria:** [Descrição]
 
