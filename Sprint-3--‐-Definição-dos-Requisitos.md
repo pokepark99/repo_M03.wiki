@@ -12,10 +12,26 @@ Breve descrição dos casos de uso a ser implementados:
 
 ### Gestão de Estadias
 ![Alt text](image-18.png)
-[Descrição]
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
 
-### Gestão da Manutenção do Ginásio/Marcações para utilização do espaço
-{Caso uso 3}[Descrição]
+### Gestão do Ginásio
+![Alt text](image-19.png)
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+* **:**
+
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
 ![Caso de Uso 4](CasoUso4-1.png)
