@@ -6,10 +6,9 @@
 ![Alt text](image-16.png)
 
 Breve descrição dos casos de uso a ser implementados:
- * **UC1.01 --Verificar Registo das saidas e entradas:** [Descrição]
- * **UC1.02 --Verificar Disponibilidade dos quartos:** [Descrição]
- * **UC1.03 --Associar quarto:** [Descrição]
- * **UC1.04 --Verificar atribuição dos quartos:** [Descrição]
+ * **Verificar Entradas e saidas dos quartos:** [Descrição]
+ * **Gere check-in e check-out:** [Descrição]
+ * **Atualiza a disponibilidade dos quartos:** [Descrição]
 
 ### Gestão das Candidaturas/Reservas e Estadias
 {Caso uso 2}[Descrição]
