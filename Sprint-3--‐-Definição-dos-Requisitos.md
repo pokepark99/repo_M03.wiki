@@ -9,9 +9,12 @@
 {Caso de uso 3}
 [Descrição]
 
-
+### Gestão da Marcação dos servições de Limpeza e Lavandaria
 ![Caso de Uso 4](CasoUso4.png)
-[Descrição]
+* **Faz pedido para limpeza:** [Descrição]
+* **Faz pedido para lavandaria:** [Descrição]
+* **Consultar Pedidos de Limpeza:** [Descrição]
+* **Consultar Pedidos de Lavandaria:** [Descrição]
 
 ## Modelos Caso de Uso
 
