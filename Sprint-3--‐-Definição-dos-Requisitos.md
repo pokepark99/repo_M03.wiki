@@ -1,4 +1,5 @@
 # Definição dos Requisitos
+## Modelos Caso de Uso
 
 {Caso de uso 1}
 [Descrição]
@@ -15,8 +16,6 @@
 * **Faz pedido para lavandaria:** [Descrição]
 * **Consultar Pedidos de Limpeza:** [Descrição]
 * **Consultar Pedidos de Lavandaria:** [Descrição]
-
-## Modelos Caso de Uso
 
 ## Regras de Negócio 
 
