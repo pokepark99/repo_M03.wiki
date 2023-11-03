@@ -1,21 +1,16 @@
 # Definição dos Requisitos
+
 ## Modelos Caso de Uso
 
-{Caso de uso 1}
-[Descrição]
+### Gestão dos Quartos / Saídas e entradas Use cases (UC1.#)
+![Alt text](image-14.png)
 
-{Caso de uso 2}
-[Descrição]
+Breve descrição dos casos de uso a ser implementados:
+ * **UC1.01 --Verificar Registo das saidas e entradas:** 
+ * **UC1.02 --Verificar Disponibilidade dos quartos:**
+ * **UC1.03 --Associar quarto:**
+ * **UC1.04 --Verificar atribuição dos quartos:**
 
-{Caso de uso 3}
-[Descrição]
-
-### Gestão da Marcação dos servições de Limpeza e Lavandaria
-![Caso de Uso 4](CasoUso4.png)
-* **Faz pedido para limpeza:** [Descrição]
-* **Faz pedido para lavandaria:** [Descrição]
-* **Consultar Pedidos de Limpeza:** [Descrição]
-* **Consultar Pedidos de Lavandaria:** [Descrição]
 
 ## Regras de Negócio 
 
