@@ -11,7 +11,7 @@ No segundo diagrama, o aluno inicia o processo ao fazer um pedido na limpeza/lav
 ## Modelagem dos Processos de Negócios
 
 ![Alt text](image-6.png)
-![Alt text](image-9.png)
+![Alt text](image-14.png)
 ![Alt text](image-13.png)
 
 ## Modelo de Dominio
@@ -23,19 +23,18 @@ Para isso usamos um diagrama de classes UML para capturar as entidades de negóc
 ### Diagrama
 Diagrama UML que representa as entidades do negócio.
  
-![Diagrama UML](<Diagrama UML.png>)
+ ![Diagrama UML](<Diagrama UML_2.png>)
 
 ### Definições
 
 * **Aluno:** Representa o aluno que vai alugar um quarto na residência.
-* **Pedido de reserva de estadia:** O pedido que indica quando e por quanto tempo o aluno quer alugar um quarto na residência. Este pedido precisa de ser aprovado.
-* **Aprovado:** Indica o estado do pedido de reserva da estadia, indicado se ele foi aceite ou não.
-* **Reserva ginásio:**  Indica a reserva de um tempo no ginásio, feito por um aluno.
-* **Check-in:** Feito depois de um pedido de estadia ser aprovado. Feito pelo aluno antes do primeiro dia da estadia.
-* **Check-out:** Feito pelo aluno quando ele quisar acabar com a estadia. Pode ser feito antes da data final da estadia.
+* **Candidatura de estadia:** A candidatura que indica quando e por quanto tempo o aluno quer alugar um quarto na residência. Depois deste pedido ser aprovado, o aluno pode fazer check-in.
+* **Check-in:** Feito depois de uma candidatura de estadia ser aprovado. Feito pelo aluno antes do primeiro dia da estadia.
+* **Check-out:** Feito pelo aluno quando ele quiser acabar com a estadia. Pode ser feito antes da data final da estadia.
 * **Quarto:** Indica o quarto reservado do aluno. Cada aluno só pode reservar um quarto de cada vez. 
-* **Pedido de Limpeza ou Lavandaria:** Um pedido feito pelos alunos para lavandaria ou limpeza do seu quarto. Este pedido precisa de ser aprovado.
-* **Confirmado:** Indica o estado do pedido de limpeza ou lavandaria, indicado se ele foi aceite ou não.
+* **Pedido de Limpeza ou Lavandaria:** Um pedido feito pelos alunos para lavandaria ou limpeza do seu quarto. 
+* **Serviço de Limpeza:** Indica se o pedido de limpeza ou lavandaria irá ser realizado.
+* **Funcionário:** Cada funcionário de limpeza corresponde a um ou mais serviços de limpeza. 
 
 
 
