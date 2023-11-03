@@ -10,8 +10,9 @@ Breve descrição dos casos de uso a ser implementados:
  * **Gere check-in e check-out:** [Descrição]
  * **Atualiza a disponibilidade dos quartos:** [Descrição]
 
-### Gestão das Candidaturas/Reservas e Estadias
-{Caso uso 2}[Descrição]
+### Gestão de Estadias
+![Alt text](image-18.png)
+[Descrição]
 
 ### Gestão da Manutenção do Ginásio/Marcações para utilização do espaço
 {Caso uso 3}[Descrição]
