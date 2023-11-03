@@ -1,18 +1,18 @@
-# Definição do Negócio 
+# Definição do Negócio  
 
+
+## Modelagem dos Processos de Negócios e suas Defenição
+
+![Alt text](image-17.png)
 Neste primeiro diagrama o processo inicia-se com o pedido de candidatura do aluno, onde passará para a verficação dos respetivos dados da candidatura. Quando o rececionista acaba de verificar os dados, ele ou aceita os dados, caso esteja tudo correto com eles, ou nao aceita caso haja algum erro.Caso haja algum erro, o pedido é negado e o aluno tem a opção de modificá-lo ou não, caso queira ele altera os dados e ele é enviado de novo para a verificação dos dados. Se ele aceitar os dados, passa para a verificação disponibilidade dos quartos. Se estiver tudo confirmado(ou seja, dados e quartos disponiveis confirmados) o rececionista regista o aluno, arquiva o processo de candidatura e o aluno recebe uma notificação que o seu pedido foi aceite.Caso ele nao confirme(houve algum problema com a associação aos quartos) ele indica o motivo e termina o processo.
+
+![Alt text](image-12.png)
 
 No segundo diagrama, o aluno inicia o processo ao fazer um pedido na limpeza/lavandaria. Em seguida, a funcionária avalia o pedido do aluno. Se o pedido não for aceite, o funcionário fornece um motivo para a recusa. O aluno recebe a justificativa da recusa. Se a funcionária aceitar, o pedido do aluno, o serviço de limpeza e lavagem é realizado.
 
- No terceiro diagrama, o aluno faz um registro para efectuar uma reserva. A rececionista é responsável por armazenar os registros das marcações.
-
-
-
-## Modelagem dos Processos de Negócios
-
-![Alt text](image-17.png)
-![Alt text](image-12.png)
 ![Alt text](image-9.png)
+
+No terceiro diagrama, o aluno faz um registro para efectuar uma reserva. A rececionista é responsável por armazenar os registros das marcações.
 
 
 ## Modelo de Dominio
