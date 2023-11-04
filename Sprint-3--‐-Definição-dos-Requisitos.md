@@ -2,7 +2,7 @@
 
 ## Modelos Caso de Uso
 
-### Gestão dos Quartos / Saídas e entradas Use cases 
+### Gestão dos Quartos / Saídas e entradas
 ![Alt text](image-21.png)
 
 Breve descrição dos casos de uso a ser implementados:
@@ -46,9 +46,9 @@ Breve descrição dos casos de uso a ser implementados:
 ## Regras de Negócio 
 As regras de negócio (RN) são dos pontos principais das decisões de negócios. Podem ser alteradas ao longo do tempo e podem ter impacto em mais do que um caso de uso. 
 É importante identificá-las e segui-las para um bom funcionamneto do negócio.
-* **RN01 --:** o cancelamneto de reservas de estadia só pode ser efutado até 3 dias antes da data pretendida;
-* **RN02 --:** os alunos têm até 24h depois da submeter a candidatura para cancelar a mesma;
-* **RN03 --:** as reservas de estadia têm de ser feitas no minimo 3 dias antes da data pretendida;
+* **RN01 --:** O cancelamneto de reservas de estadia só pode ser efutado até 3 dias antes da data pretendida;
+* **RN02 --:** Os alunos têm até 24h depois da submeter a candidatura para cancelar a mesma;
+* **RN03 --:** As reservas de estadia têm de ser feitas no minimo 3 dias antes da data pretendida;
 * **RN04 --:** O ginásio só suporta no máximo 10 pessoas no mesmo horário;
 * **RN05 --:** 
 
