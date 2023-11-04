@@ -20,17 +20,17 @@ Breve descrição dos casos de uso a ser implementados:
  * **Consulta detalhes de suas estadias:** Quando vai fazer pedidos de estadia pode consultar as suas estadias anteriores ou futuras, ou até detalhes da atual estadia.
  * **Solicita pedido de suspensão da estadia:** Solicita pedido para cancelar a sua estadia, seja a atual ou futuras que tenha feito.
  * **Faz pagamentos mensais:** Paga mensalmente o seu valor associado à sua estadia.
- * **Aceder a detalhes:** -
- * **Descarregar recibos:** [Descrição]
+ * **Aceder a detalhes:** Acede aos detalhes referentes aos seus pagamentos, já feitos ou os próximos.
+ * **Descarregar recibos:** Descarrega os recbidos após o pagamento. Pode descarregar também recibos referentes a pagamentos antigos.
 
 ### Gestão do Ginásio
 ![Alt text](image-19.png)
-* **Consulta reservas:** [Descrição]
-* **Gerir horários:** [Descrição]
-* **Solicita pedidos de manutensão mensais:** [Descrição]
-* **Consultar horários:** [Descrição]
-* **Reservas do espaço:** [Descrição]
-* **Faz check-in e check-out:** [Descrição]
+* **Consulta reservas:** Consulta reservas feitas pelos alunos para utilização do espaço em certo horário.
+* **Gerir horários:** Gere os horários para o ginásio. Pode alterar o horário de abertura e fecho do mesmo.
+* **Solicita pedidos de manutensão mensais:** Solicita a uma empresa externa manutenção para os equipamentos do ginásio.
+* **Consultar horários:** Acede aos horários do ginásio.
+* **Reservas do espaço:** Reserva um determinado periodo de tempo para utilização do espaço.
+* **Faz check-in e check-out:** Faz check-in e check-out a entrar e a sair do ginásio.
 
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
