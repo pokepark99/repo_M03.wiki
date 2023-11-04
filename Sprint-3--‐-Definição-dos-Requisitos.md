@@ -12,25 +12,25 @@ Breve descrição dos casos de uso a ser implementados:
 
 ### Gestão de Estadias
 ![Alt text](image-18.png)
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
+ * **Consulta detalhes da candidatura:** [Descrição]
+ * **Aprova os pedidos de estadias:** [Descrição]
+ * **Emite recibos:** [Descrição]
+ * **Gere check-in e check-out:** [Descrição]
+ * **Atualiza disponibilidade dos quartos:** [Descrição]
+ * **Faz pedidos de estadias:** [Descrição]
+ * **Solicita pedido de suspensão da estadia:** [Descrição]
+ * **Faz pagamentos mensais:** [Descrição]
+ * **Aceder a detalhes:** [Descrição]
+ * **Descarregar recibos:** [Descrição]
 
 ### Gestão do Ginásio
 ![Alt text](image-19.png)
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
-* **:**
+* **Consulta reservas:** [Descrição]
+* **Gerir horários:** [Descrição]
+* **Solicita pedidos de manutensão mensais:** [Descrição]
+* **Consultar horários:** [Descrição]
+* **Reservas do espaço:** [Descrição]
+* **Faz check-in e check-out:** [Descrição]
 
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
