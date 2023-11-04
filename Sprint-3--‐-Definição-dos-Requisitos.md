@@ -2,7 +2,7 @@
 
 ## Modelos Caso de Uso
 
-### Gestão dos Quartos / Saídas e entradas Use cases (UC1.#)
+### Gestão dos Quartos / Saídas e entradas Use cases 
 ![Alt text](image-21.png)
 
 Breve descrição dos casos de uso a ser implementados:
