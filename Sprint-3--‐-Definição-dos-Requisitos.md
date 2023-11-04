@@ -16,7 +16,7 @@ Breve descrição dos casos de uso a ser implementados:
  * **Emite recibos:** Emite recibos todos os meses referentes aos pagamentos mensais feitos pelos alunos.
  * **Gere check-in e check-out:** Gere check-in do aluno, quando o mesmo chega à residência, e o seu check-out quando este quer se ir embora.
  * **Atualiza disponibilidade dos quartos:** Atualiza a disponibilidade dos quartos quando feito o check.in ou o check-out, atualizando-os para disponíveis ou ocupados consoante a situção.
- * **Faz pedidos de estadias:**Faz pedidos para estadia, pode ser feito várias vezes, por periodos de tempo diferentes e em alturas distintas.
+ * **Faz pedidos de estadias:** Faz pedidos para estadia, pode ser feito várias vezes, por periodos de tempo diferentes e em alturas distintas.
  * **Consulta detalhes de suas estadias:** Quando vai fazer pedidos de estadia pode consultar as suas estadias anteriores ou futuras, ou até detalhes da atual estadia.
  * **Solicita pedido de suspensão da estadia:** Solicita pedido para cancelar a sua estadia, seja a atual ou futuras que tenha feito.
  * **Faz pagamentos mensais:** Paga mensalmente o seu valor associado à sua estadia.
