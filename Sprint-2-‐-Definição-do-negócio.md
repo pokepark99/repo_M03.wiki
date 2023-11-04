@@ -23,20 +23,19 @@ Para isso usamos um diagrama de classes UML para capturar as entidades de negóc
 
 ### Diagrama
 Diagrama UML que representa as entidades do negócio.
- 
-![Diagrama UML](<Diagrama UML.png>)
+
+ ![Diagrama UML](<Diagrama UML_2-1.png>)
 
 ### Definições
 
 * **Aluno:** Representa o aluno que vai alugar um quarto na residência.
-* **Pedido de reserva de estadia:** O pedido que indica quando e por quanto tempo o aluno quer alugar um quarto na residência. Este pedido precisa de ser aprovado.
-* **Aprovado:** Indica o estado do pedido de reserva da estadia, indicado se ele foi aceite ou não.
-* **Reserva ginásio:**  Indica a reserva de um tempo no ginásio, feito por um aluno.
+* **Candidatura de estadia:** O pedido que indica quando e por quanto tempo o aluno quer alugar um quarto na residência. Este pedido precisa de ser aprovado.
 * **Check-in:** Feito depois de um pedido de estadia ser aprovado. Feito pelo aluno antes do primeiro dia da estadia.
 * **Check-out:** Feito pelo aluno quando ele quisar acabar com a estadia. Pode ser feito antes da data final da estadia.
 * **Quarto:** Indica o quarto reservado do aluno. Cada aluno só pode reservar um quarto de cada vez. 
 * **Pedido de Limpeza ou Lavandaria:** Um pedido feito pelos alunos para lavandaria ou limpeza do seu quarto. Este pedido precisa de ser aprovado.
-* **Confirmado:** Indica o estado do pedido de limpeza ou lavandaria, indicado se ele foi aceite ou não.
+* **Serviço de Limpeza:** Indica o estado do pedido de limpeza. 
+* **Funcionário:** Indica o funcionário de limpeza relacionado a um serviço. Cada funcionário pode ser responsavel por mais do que um serviço.
 
 
 
