@@ -35,12 +35,13 @@ Breve descrição dos casos de uso a ser implementados:
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
 ![Caso de Uso 4](CasoUso4-1.png)
-* **Faz Pedido de Limpeza:** [Descrição]
-* **Faz Pedido de Lavandaria:** [Descrição]
-* **Faz Limpeza/Lavandaria:** [Descrição]
-* **Atualizar Estado dos Pedidos:** [Descrição]
-* **Consultar Pedidos de Limpeza:** [Descrição]
-* **Consultar Pedidos de Lavandaria:** [Descrição]
+
+* **Faz Pedido de Limpeza:** O aluno faz um pedido para limpeza do seu quarto.
+* **Faz Pedido de Lavandaria:** O aluno faz um pedido para lavandaria do seu quarto.
+* **Faz Limpeza/Lavandaria:** O funcionário de limpeza realiza o pedido de limpeza ou lavandaria.
+* **Atualizar Estado dos Pedidos:** Indica se um pedido de limpeza ou lavandaria foi realizado ou não.
+* **Consultar Pedidos de Limpeza:** O funcionário de limpeza pode consultar os pedidos de limpeza feitos pelo aluno.
+* **Consultar Pedidos de Lavandaria:** O funcionário de limpeza pode consultar os pedidos de lavandaria feitos pelo aluno.
 
 ## Regras de Negócio 
 As regras de negócio (RN) são dos pontos principais das decisões de negócios. Podem ser alteradas ao longo do tempo e podem ter impacto em mais do que um caso de uso. 
