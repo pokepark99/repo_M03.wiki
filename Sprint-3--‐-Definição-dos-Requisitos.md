@@ -46,10 +46,10 @@ Breve descrição dos casos de uso a ser implementados:
 ## Regras de Negócio 
 As regras de negócio (RN) são dos pontos principais das decisões de negócios. Podem ser alteradas ao longo do tempo e podem ter impacto em mais do que um caso de uso. 
 É importante identificá-las e segui-las para um bom funcionamneto do negócio.
-* **RN01 --:** O cancelamneto de reservas de estadia só pode ser efutado até 3 dias antes da data pretendida;
-* **RN02 --:** Os alunos têm até 24h depois da submeter a candidatura para cancelar a mesma;
-* **RN03 --:** As reservas de estadia têm de ser feitas no minimo 3 dias antes da data pretendida;
-* **RN04 --:** O ginásio só suporta no máximo 10 pessoas no mesmo horário;
+* **RN01:** O cancelamneto de reservas de estadia só pode ser efutado até 3 dias antes da data pretendida;
+* **RN02:** Os alunos têm até 24h depois da submeter a candidatura para cancelar a mesma;
+* **RN03:** As reservas de estadia têm de ser feitas no minimo 3 dias antes da data pretendida;
+* **RN04:** O ginásio só suporta no máximo 10 pessoas no mesmo horário;
 
 ## Requisitos não funcionais
 * **RF01:** Os alunos iram necessitar de fazer login com a sua conta da escola para fazer uma candidatura;
