@@ -50,11 +50,11 @@ As regras de negócio (RN) são dos pontos principais das decisões de negócios
 * **RN02 --:** Os alunos têm até 24h depois da submeter a candidatura para cancelar a mesma;
 * **RN03 --:** As reservas de estadia têm de ser feitas no minimo 3 dias antes da data pretendida;
 * **RN04 --:** O ginásio só suporta no máximo 10 pessoas no mesmo horário;
-* **RN05 --:** 
 
 ## Requisitos não funcionais
 * **RF01:** Os alunos iram necessitar de fazer login com a sua conta da escola para fazer uma candidatura;
-* **RF02:** 
+* **RF02:** Opera em vários browsers tal como Chrome, Internet Explorer, Firefox e Opera, entre outros;
+* **RF03:** Funciona em dispositivos mobile tal como em PCs;
 
 ## Pressupostos e Restrições
 * **PR01:** O processo de candidatura só suporta português e inglês;
