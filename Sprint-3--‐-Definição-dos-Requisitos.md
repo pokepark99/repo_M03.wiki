@@ -7,7 +7,7 @@
 
 Breve descrição dos casos de uso a ser implementados:
  * **C1.01 - Controla Entradas e saídas dos quartos:** Controla as entradas e saidas dos alunos nos seus respetivos quartos, têm acesso à hora e dia de cada registo.
- * **C1.02 - Verifica quartos disponíveis** Consulta/verifica quais quartos disponíveis e dos que estão ocupados quais os respetivos launos associados a eles.
+ * **C1.02 - Verifica quartos disponíveis:** Consulta/verifica quais quartos disponíveis e dos que estão ocupados quais os respetivos launos associados a eles.
 
 ### Gestão de Estadias
 ![Caso de Uso 2](image-25.png)
