@@ -116,6 +116,11 @@
     <td>Consultar Pedidos de Lavandaria</td>
     <td>Could</td>
  </tr>
+  <tr> 
+    <td>C1.10</td>
+    <td>Aceder a detalhes</td>
+    <td>Would</td>
+ </tr>
 </table>
 
 ## Roteiro do projeto
