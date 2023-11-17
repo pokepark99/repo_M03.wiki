@@ -6,7 +6,7 @@
 ## Product Backlog preparação
 | Letter | Digit | Character |
 | :----: | :---: | :-------: |
-| a aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa    | 4     | $         |
+| a aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabb    | 4     | $         |
 |        | 365   | m         |
 | b      |       | ^         |
 
