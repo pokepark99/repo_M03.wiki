@@ -86,6 +86,36 @@
     <td>Atualizar Estado dos Pedidos</td>
     <td>Should</td>
  </tr>
+ <tr> 
+    <td>C1.06</td>
+    <td>Consulta detalhes de suas estadias</td>
+    <td>Could</td>
+ </tr>
+ <tr> 
+    <td>C2.01</td>
+    <td>Consulta reservas</td>
+    <td>Could</td>
+ </tr>
+ <tr> 
+    <td>C2.02</td>
+    <td>Gerir horários</td>
+    <td>Could</td>
+ </tr>
+ <tr> 
+    <td>C2.03</td>
+    <td>Solicita pedidos de manutensão mensais</td>
+    <td>Could</td>
+ </tr>
+ <tr> 
+    <td>C3.04</td>
+    <td>Consultar Pedidos de Limpeza</td>
+    <td>Could</td>
+ </tr>
+ <tr> 
+    <td>C3.05</td>
+    <td>Consultar Pedidos de Lavandaria</td>
+    <td>Could</td>
+ </tr>
 </table>
 
 ## Roteiro do projeto
