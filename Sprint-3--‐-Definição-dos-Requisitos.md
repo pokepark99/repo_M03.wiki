@@ -6,22 +6,22 @@
 ![Caso de Uso 1](image-26.png)
 
 Breve descrição dos casos de uso a ser implementados:
- * **Controla Entradas e saídas dos quartos:** Controla as entradas e saidas dos alunos nos seus respetivos quartos, têm acesso à hora e dia de cada registo.
- * **Verifica quartos disponíveis** Consulta/verifica quais quartos disponíveis e dos que estão ocupados quais os respetivos launos associados a eles.
+ * **C1.01 - Controla Entradas e saídas dos quartos:** Controla as entradas e saidas dos alunos nos seus respetivos quartos, têm acesso à hora e dia de cada registo.
+ * **C1.02 - Verifica quartos disponíveis** Consulta/verifica quais quartos disponíveis e dos que estão ocupados quais os respetivos launos associados a eles.
 
 ### Gestão de Estadias
 ![Caso de Uso 2](image-25.png)
- * **Consulta detalhes da candidatura:** Consulta detalhes da candidatura de cada aluno. Apenas pode consultar as informações.
- * **Aprova os pedidos de estadias:** Aprova pedidos relacionados às estadias, seja de pedidos de estadia, para qualquer altura ou periodo de tempo, seja de suspensão da estadia.
- * **Emite recibos:** Emite recibos todos os meses referentes aos pagamentos mensais feitos pelos alunos.
- * **Gere check-in e check-out:** Gere check-in do aluno, quando o mesmo chega à residência, e o seu check-out quando este quer se ir embora.
- * **Atualiza disponibilidade dos quartos:** Atualiza a disponibilidade dos quartos quando feito o check.in ou o check-out, atualizando-os para disponíveis ou ocupados consoante a situção.
- * **Faz pedidos de estadias:** Faz pedidos para estadia, pode ser feito várias vezes, por periodos de tempo diferentes e em alturas distintas.
- * **Consulta detalhes de suas estadias:** Quando vai fazer pedidos de estadia pode consultar as suas estadias anteriores ou futuras, ou até detalhes da atual estadia.
- * **Solicita pedido de suspensão da estadia:** Solicita pedido para cancelar a sua estadia, seja a atual ou futuras que tenha feito.
- * **Faz pagamentos mensais:** Paga mensalmente o seu valor associado à sua estadia.
- * **Aceder a detalhes:** Acede aos detalhes referentes aos seus pagamentos, já feitos ou os próximos.
- * **Descarregar recibos:** Descarrega os recbidos após o pagamento. Pode descarregar também recibos referentes a pagamentos antigos.
+ * **C2.01 - Consulta detalhes da candidatura:** Consulta detalhes da candidatura de cada aluno. Apenas pode consultar as informações.
+ * **C2.02 - Aprova os pedidos de estadias:** Aprova pedidos relacionados às estadias, seja de pedidos de estadia, para qualquer altura ou periodo de tempo, seja de suspensão da estadia.
+ * **C2.03 - Emite recibos:** Emite recibos todos os meses referentes aos pagamentos mensais feitos pelos alunos.
+ * **C2.04 - Gere check-in e check-out:** Gere check-in do aluno, quando o mesmo chega à residência, e o seu check-out quando este quer se ir embora.
+ * **C2.05 - Atualiza disponibilidade dos quartos:** Atualiza a disponibilidade dos quartos quando feito o check.in ou o check-out, atualizando-os para disponíveis ou ocupados consoante a situção.
+ * **C2.06 - Consulta detalhes de suas estadias:** Quando vai fazer pedidos de estadia pode consultar as suas estadias anteriores ou futuras, ou até detalhes da atual estadia.
+ * **C2.07 - Faz pedidos de estadias:** Faz pedidos para estadia, pode ser feito várias vezes, por periodos de tempo diferentes e em alturas distintas.
+ * **C2.08 - Solicita pedido de suspensão da estadia:** Solicita pedido para cancelar a sua estadia, seja a atual ou futuras que tenha feito.
+ * **C2.09 - Faz pagamentos mensais:** Paga mensalmente o seu valor associado à sua estadia.
+ * **C2.10 - Aceder a detalhes:** Acede aos detalhes referentes aos seus pagamentos, já feitos ou os próximos.
+ * **C2.11 - Descarregar recibos:** Descarrega os recbidos após o pagamento. Pode descarregar também recibos referentes a pagamentos antigos.
 
 ### Gestão do Ginásio
 ![Caso de Uso 3](image-24.png)
