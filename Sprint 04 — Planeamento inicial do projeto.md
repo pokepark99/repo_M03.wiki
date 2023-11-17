@@ -1,0 +1,1 @@
+# Planeamento inicial do projeto
