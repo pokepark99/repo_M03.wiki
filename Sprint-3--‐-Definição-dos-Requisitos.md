@@ -24,7 +24,7 @@ Breve descrição dos casos de uso a ser implementados:
  * **Descarregar recibos:** Descarrega os recbidos após o pagamento. Pode descarregar também recibos referentes a pagamentos antigos.
 
 ### Gestão do Ginásio
-![Alt text](image-19.png)
+![Caso de Uso 3](image-24.png)
 * **Consulta reservas:** Consulta reservas feitas pelos alunos para utilização do espaço em certo horário.
 * **Gerir horários:** Gere os horários para o ginásio. Pode alterar o horário de abertura e fecho do mesmo.
 * **Solicita pedidos de manutensão mensais:** Solicita a uma empresa externa manutenção para os equipamentos do ginásio.
