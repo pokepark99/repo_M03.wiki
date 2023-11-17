@@ -12,19 +12,79 @@
     <th>Prioridade</th>
   </tr>
   <tr>
-    <td>Data </td>
-    <td>Data</td>
-    <td>Data</td>
+    <td>C1.01 </td>
+    <td>Consulta detalhes da candidatura</td>
+    <td>Must</td>
   </tr>
   <tr> 
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
+    <td>C1.02 </td>
+    <td>Aprova os pedidos de estadias</td>
+    <td>Must</td>
  </tr>
  <tr> 
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
+    <td>C1.04 </td>
+    <td>Gere check-in e check-out</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C1.05 </td>
+    <td>Atualiza disponibilidade dos quartos</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C1.07 </td>
+    <td>Faz pedidos de estadias</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C1.08 </td>
+    <td>Solicita pedido de suspensão da estadia</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C1.09 </td>
+    <td>Faz pagamentos mensais</td>
+    <td>Must</td>
+ </tr>
+ <tr> 
+    <td>C1.03 </td>
+    <td>Emite recibos</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C1.11 </td>
+    <td>Descarregar recibos</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C2.04 </td>
+    <td>Consultar horários</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C2.05 </td>
+    <td>Reservas do espaço</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C2.06 </td>
+    <td>Faz check-in e check-out</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C3.01 </td>
+    <td>Faz Pedido de Limpeza</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C3.02 </td>
+    <td>Faz Pedido de Lavandaria</td>
+    <td>Should</td>
+ </tr>
+ <tr> 
+    <td>C3.03 </td>
+    <td>Atualizar Estado dos Pedidos</td>
+    <td>Should</td>
  </tr>
 </table>
 
