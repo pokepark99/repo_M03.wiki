@@ -11,35 +11,35 @@ Breve descrição dos casos de uso a ser implementados:
 
 ### Gestão de Estadias
 ![Caso de Uso 2](image-25.png)
- * **C2.01 - Consulta detalhes da candidatura:** Consulta detalhes da candidatura de cada aluno. Apenas pode consultar as informações.
- * **C2.02 - Aprova os pedidos de estadias:** Aprova pedidos relacionados às estadias, seja de pedidos de estadia, para qualquer altura ou periodo de tempo, seja de suspensão da estadia.
- * **C2.03 - Emite recibos:** Emite recibos todos os meses referentes aos pagamentos mensais feitos pelos alunos.
- * **C2.04 - Gere check-in e check-out:** Gere check-in do aluno, quando o mesmo chega à residência, e o seu check-out quando este quer se ir embora.
- * **C2.05 - Atualiza disponibilidade dos quartos:** Atualiza a disponibilidade dos quartos quando feito o check.in ou o check-out, atualizando-os para disponíveis ou ocupados consoante a situção.
- * **C2.06 - Consulta detalhes de suas estadias:** Quando vai fazer pedidos de estadia pode consultar as suas estadias anteriores ou futuras, ou até detalhes da atual estadia.
- * **C2.07 - Faz pedidos de estadias:** Faz pedidos para estadia, pode ser feito várias vezes, por periodos de tempo diferentes e em alturas distintas.
- * **C2.08 - Solicita pedido de suspensão da estadia:** Solicita pedido para cancelar a sua estadia, seja a atual ou futuras que tenha feito.
- * **C2.09 - Faz pagamentos mensais:** Paga mensalmente o seu valor associado à sua estadia.
- * **C2.10 - Aceder a detalhes:** Acede aos detalhes referentes aos seus pagamentos, já feitos ou os próximos.
- * **C2.11 - Descarregar recibos:** Descarrega os recbidos após o pagamento. Pode descarregar também recibos referentes a pagamentos antigos.
+ * **C1.01 - Consulta detalhes da candidatura:** Consulta detalhes da candidatura de cada aluno. Apenas pode consultar as informações.
+ * **C1.02 - Aprova os pedidos de estadias:** Aprova pedidos relacionados às estadias, seja de pedidos de estadia, para qualquer altura ou periodo de tempo, seja de suspensão da estadia.
+ * **C1.03 - Emite recibos:** Emite recibos todos os meses referentes aos pagamentos mensais feitos pelos alunos.
+ * **C1.04 - Gere check-in e check-out:** Gere check-in do aluno, quando o mesmo chega à residência, e o seu check-out quando este quer se ir embora.
+ * **C1.05 - Atualiza disponibilidade dos quartos:** Atualiza a disponibilidade dos quartos quando feito o check.in ou o check-out, atualizando-os para disponíveis ou ocupados consoante a situção.
+ * **C1.06 - Consulta detalhes de suas estadias:** Quando vai fazer pedidos de estadia pode consultar as suas estadias anteriores ou futuras, ou até detalhes da atual estadia.
+ * **C1.07 - Faz pedidos de estadias:** Faz pedidos para estadia, pode ser feito várias vezes, por periodos de tempo diferentes e em alturas distintas.
+ * **C1.08 - Solicita pedido de suspensão da estadia:** Solicita pedido para cancelar a sua estadia, seja a atual ou futuras que tenha feito.
+ * **C1.09 - Faz pagamentos mensais:** Paga mensalmente o seu valor associado à sua estadia.
+ * **C1.10 - Aceder a detalhes:** Acede aos detalhes referentes aos seus pagamentos, já feitos ou os próximos.
+ * **C1.11 - Descarregar recibos:** Descarrega os recbidos após o pagamento. Pode descarregar também recibos referentes a pagamentos antigos.
 
 ### Gestão do Ginásio
 ![Caso de Uso 3](image-24.png)
-* **C3.01 - Consulta reservas:** Consulta reservas feitas pelos alunos para utilização do espaço em certo horário.
-* **C3.02 - Gerir horários:** Gere os horários para o ginásio. Pode alterar o horário de abertura e fecho do mesmo.
-* **C3.03 - Solicita pedidos de manutensão mensais:** Solicita a uma empresa externa manutenção para os equipamentos do ginásio.
-* **C3.04 - Consultar horários:** Acede aos horários do ginásio.
-* **C3.05 - Reservas do espaço:** Reserva um determinado periodo de tempo para utilização do espaço.
-* **C3.06 - Faz check-in e check-out:** Faz check-in e check-out a entrar e a sair do ginásio.
+* **C2.01 - Consulta reservas:** Consulta reservas feitas pelos alunos para utilização do espaço em certo horário.
+* **C2.02 - Gerir horários:** Gere os horários para o ginásio. Pode alterar o horário de abertura e fecho do mesmo.
+* **C2.03 - Solicita pedidos de manutensão mensais:** Solicita a uma empresa externa manutenção para os equipamentos do ginásio.
+* **C2.04 - Consultar horários:** Acede aos horários do ginásio.
+* **C2.05 - Reservas do espaço:** Reserva um determinado periodo de tempo para utilização do espaço.
+* **C2.06 - Faz check-in e check-out:** Faz check-in e check-out a entrar e a sair do ginásio.
 
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
 ![Caso de Uso 4](CdUso4.png)
-* **C4.01 - Faz Pedido de Limpeza:** O aluno faz um pedido para limpeza do seu quarto.
-* **C4.02 - Faz Pedido de Lavandaria:** O aluno faz um pedido para lavandaria do seu quarto.
-* **C4.03 - Atualizar Estado dos Pedidos:** Indica se um pedido de limpeza ou lavandaria foi realizado ou não.
-* **C4.04 - Consultar Pedidos de Limpeza:** O funcionário de limpeza pode consultar os pedidos de limpeza feitos pelo aluno.
-* **C4.05 - Consultar Pedidos de Lavandaria:** O funcionário de limpeza pode consultar os pedidos de lavandaria feitos pelo aluno.
+* **C3.01 - Faz Pedido de Limpeza:** O aluno faz um pedido para limpeza do seu quarto.
+* **C3.02 - Faz Pedido de Lavandaria:** O aluno faz um pedido para lavandaria do seu quarto.
+* **C3.03 - Atualizar Estado dos Pedidos:** Indica se um pedido de limpeza ou lavandaria foi realizado ou não.
+* **C3.04 - Consultar Pedidos de Limpeza:** O funcionário de limpeza pode consultar os pedidos de limpeza feitos pelo aluno.
+* **C3.05 - Consultar Pedidos de Lavandaria:** O funcionário de limpeza pode consultar os pedidos de lavandaria feitos pelo aluno.
 
 ## Regras de Negócio 
 As regras de negócio (RN) são dos pontos principais das decisões de negócios. Podem ser alteradas ao longo do tempo e podem ter impacto em mais do que um caso de uso. 
