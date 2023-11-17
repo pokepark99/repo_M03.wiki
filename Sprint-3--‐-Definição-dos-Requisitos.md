@@ -25,17 +25,16 @@ Breve descrição dos casos de uso a ser implementados:
 
 ### Gestão do Ginásio
 ![Caso de Uso 3](image-24.png)
-* **Consulta reservas:** Consulta reservas feitas pelos alunos para utilização do espaço em certo horário.
-* **Gerir horários:** Gere os horários para o ginásio. Pode alterar o horário de abertura e fecho do mesmo.
-* **Solicita pedidos de manutensão mensais:** Solicita a uma empresa externa manutenção para os equipamentos do ginásio.
-* **Consultar horários:** Acede aos horários do ginásio.
-* **Reservas do espaço:** Reserva um determinado periodo de tempo para utilização do espaço.
-* **Faz check-in e check-out:** Faz check-in e check-out a entrar e a sair do ginásio.
+* **C3.01 - Consulta reservas:** Consulta reservas feitas pelos alunos para utilização do espaço em certo horário.
+* **C3.02 - Gerir horários:** Gere os horários para o ginásio. Pode alterar o horário de abertura e fecho do mesmo.
+* **C3.03 - Solicita pedidos de manutensão mensais:** Solicita a uma empresa externa manutenção para os equipamentos do ginásio.
+* **C3.04 - Consultar horários:** Acede aos horários do ginásio.
+* **C3.05 - Reservas do espaço:** Reserva um determinado periodo de tempo para utilização do espaço.
+* **C3.06 - Faz check-in e check-out:** Faz check-in e check-out a entrar e a sair do ginásio.
 
 
 ### Gestão da Marcação dos servições de Limpeza e Lavandaria
 ![Caso de Uso 4](CdUso4.png)
-
 * **C4.01 - Faz Pedido de Limpeza:** O aluno faz um pedido para limpeza do seu quarto.
 * **C4.02 - Faz Pedido de Lavandaria:** O aluno faz um pedido para lavandaria do seu quarto.
 * **C4.03 - Atualizar Estado dos Pedidos:** Indica se um pedido de limpeza ou lavandaria foi realizado ou não.
