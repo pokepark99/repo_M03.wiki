@@ -7,8 +7,8 @@
 
 <table border="1">
  <tr> 
-    <th>UC código</th>
-    <th>UC nome</th>
+    <th>UC Código</th>
+    <th>UC Nome</th>
     <th>Prioridade</th>
   </tr>
   <tr>
@@ -33,8 +33,8 @@
 <table border="1">
  <tr> 
     <th>Data</th>
-    <th>lançamento</th>
-     <th>Caracteristicas
+    <th>Release</th>
+     <th>Features
      </th>
     <th>Número Sprint</th>
     
