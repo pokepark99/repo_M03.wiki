@@ -9,7 +9,7 @@ O objetivo desta Wiki é desenvolver uma solução de Software para a gestão da
 Sprint 1 - [Visão do produto](https://github.com/pokepark99/repo_M03/wiki/Sprint-1-%E2%80%90-Vis%C3%A3o-do-produto) <br />
 Sprint 2 - [Definição do negócio](https://github.com/pokepark99/repo_M03/wiki/Sprint-2-%E2%80%90-Defini%C3%A7%C3%A3o-do-neg%C3%B3cio) <br />
 Sprint 3 - [Definição dos Requisitos](https://github.com/pokepark99/repo_M03/wiki/Sprint-3--%E2%80%90-Defini%C3%A7%C3%A3o-dos-Requisitos) <br />
-Sprint 4 - <> <br />
+Sprint 4 - [Planeamento de Projeto](https://github.com/pokepark99/repo_M03/wiki/Sprint-4-%E2%80%90-Planeamento-inicial-do-projeto) <br />
 Sprint 5 - <> <br />
 Sprint 6 - <> <br />
 Sprint 7 - <> <br />
