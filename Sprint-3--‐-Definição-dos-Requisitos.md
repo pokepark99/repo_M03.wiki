@@ -55,3 +55,5 @@ As regras de negócio (RN) são dos pontos principais das decisões de negócios
 ## Pressupostos e Restrições
 * **PR01:** O processo de candidatura só suporta português e inglês;
 * **PR02:** Este projeto estará pronto antes do próximo ano letivo;
+* **PR03:** O sistema assume que a infraestrutura de rede na residência universitária é estável e de confiança. 
+* **PR04:** O desenvolvimento do projeto deve seguir as práticas éticas e legais de proteção de dados, conforme regulamentações da Comissão Nacional da Proteção de Dados. 
