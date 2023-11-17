@@ -3,14 +3,14 @@
 ## Modelos Caso de Uso
 
 ### Gestão dos Quartos / Saídas e entradas
-![Alt text](image-21.png)
+![Alt text](image-26.png)
 
 Breve descrição dos casos de uso a ser implementados:
  * **Controla Entradas e saídas dos quartos:** Controla as entradas e saidas dos alunos nos seus respetivos quartos, têm acesso à hora e dia de cada registo.
  * **Verifica quartos disponíveis** Consulta/verifica quais quartos disponíveis e dos que estão ocupados quais os respetivos launos associados a eles.
 
 ### Gestão de Estadias
-![Alt text](image-23.png)
+![Caso de Uso 3](image-25.png)
  * **Consulta detalhes da candidatura:** Consulta detalhes da candidatura de cada aluno. Apenas pode consultar as informações.
  * **Aprova os pedidos de estadias:** Aprova pedidos relacionados às estadias, seja de pedidos de estadia, para qualquer altura ou periodo de tempo, seja de suspensão da estadia.
  * **Emite recibos:** Emite recibos todos os meses referentes aos pagamentos mensais feitos pelos alunos.
