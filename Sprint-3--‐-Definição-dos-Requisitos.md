@@ -41,11 +41,16 @@ As regras de negócio (RN) são dos pontos principais das decisões de negócios
 * **RN02:** Os alunos têm até 24h depois da submeter a candidatura para cancelar a mesma;
 * **RN03:** As reservas de estadia têm de ser feitas no minimo 3 dias antes da data pretendida;
 * **RN04:** O ginásio só suporta no máximo 10 pessoas no mesmo horário;
+* **RN05:** As reservas de estadia para estadias curtas (por exemplo, ocupação no verão) têm prioridade para quartos específicos.
+* **RN06:** O sistema deve notificar automaticamente os alunos sobre a aprovação ou recusa dos pedidos de estadia. 
 
 ## Requisitos não funcionais
-* **RF01:** Os alunos iram necessitar de fazer login com a sua conta da escola para fazer uma candidatura;
-* **RF02:** Opera em vários browsers tal como Chrome, Internet Explorer, Firefox e Opera, entre outros;
-* **RF03:** Funciona em dispositivos mobile tal como em PCs;
+* **RNF01:** Os alunos iram necessitar de fazer login com a sua conta da escola para fazer uma candidatura;
+* **RNF02:** Opera em vários browsers tal como Chrome, Internet Explorer, Firefox e Opera, entre outros;
+* **RNF03:** Funciona em dispositivos mobile tal como em PCs;
+* **RNF04:** O sistema deve ser compatível com os padrões de acessibilidade para garantir uma experiência inclusiva. 
+* **Detalhes técnicos:** garantir que o software seja utilizado de forma eficaz por todas as pessoas, independentemente de suas habilidades físicas, sensoriais ou cognitivas. O sistema deve seguir as diretrizes e normas de acessibilidade, estabelecidas pelo W3C (World Wide Web Consortium), para garantir que pessoas com deficiência tenham igualdade de acesso e uso do software. Isso pode incluir a implementação de recursos como navegação por teclado, descrições de texto para elementos visuais, contraste adequado para pessoas com baixa visão, entre outras práticas que tornam o sistema acessível a todos.
+* **RNF05:** O tempo de resposta do sistema para consultas de estadia não deve exceder 3 segundos. 
 
 ## Pressupostos e Restrições
 * **PR01:** O processo de candidatura só suporta português e inglês;
