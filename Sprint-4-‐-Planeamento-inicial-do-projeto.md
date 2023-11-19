@@ -125,6 +125,8 @@
 
 ## Roteiro do projeto
 
+O projeto vai ter 3 Releases
+
 <table border="1">
  <tr> 
     <th>Data</th>
@@ -136,40 +138,21 @@
   </tr>
   <tr>
     <td>26/06/2024 </td>
-    <td>Pedidos/Check-in check-out/ Candidatura/ Pagamento</td>
-    <td>Consulta detalhes da candidatura <br>
-     Aprova os pedidos de estadias<br>
-     Gere check-in e check-out<br>
-     Atualiza disponibilidade dos quartos<br>
-     Faz pedidos de estadias <br>
-     Solicita pedido de suspensão da estadia<br>
-     Faz pagamentos mensais</td>
+    <td>visão 1</td>
+<td>Sistema dos pedidos(referentes à estadia) e Pagamentos</td>
     <td>7</td>
   </tr>
 
   <tr> 
     <td>01/08/2024</td>
-    <td>Detalhes pagamentos/ Ginásio/Serviços Limpeza/Outros Pedidos</td>
-    <td>Emite recibos<br>
-    Descarregar recibos	<br>
-    Consultar horários<br>
-    Reservas do espaço<br>
-    Faz check-in e check-out<br>
-    Faz Pedido de Limpeza<br>
-    Faz Pedido de Lavandaria<br>
-    Atualizar Estado dos Pedidos<br></td>
+    <td>visão 2</td>
+    <td>sistema secundário pagamentos, ginásio/serviços de limpeza e outros pedidos<br>
     <td>11</td>
  </tr>
  <tr> 
     <td>01/12/2024</td>
-    <td>Detalhes/ Horários</td>
-    <td>Consulta detalhes de suas estadias<br>
-    Consulta reservas<br>
-    Gerir horários	<br>
-    Solicita pedidos de manutensão mensais<br>
-    Consultar Pedidos de Limpeza<br>
-    Consultar Pedidos de Lavandaria<br>
-    Aceder a detalhes<br></td>
+    <td>visão 3</td>
+    <td>Consultas detalhadas, pedidos terciários, gestão de horários<br>
     <td>14</td>
  </tr>
  
