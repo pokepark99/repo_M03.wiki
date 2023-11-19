@@ -135,8 +135,8 @@
     
   </tr>
   <tr>
-    <td>Data </td>
-    <td>Check-in/check-out, candidatura,</td>
+    <td>01/06/2024 </td>
+    <td>Pedidos/Check-in check-out/ Candidatura/ Pagamento</td>
     <td>Consulta detalhes da candidatura <br>
      Aprova os pedidos de estadias<br>
      Gere check-in e check-out<br>
@@ -148,7 +148,7 @@
   </tr>
 
   <tr> 
-    <td>Data</td>
+    <td>01/08/2024</td>
     <td>Detalhes pagamentos/ Ginásio/Serviços Limpeza/Outros Pedidos</td>
     <td>Emite recibos<br>
     Descarregar recibos	<br>
@@ -162,7 +162,7 @@
  </tr>
  <tr> 
     <td>Data</td>
-    <td>Pedidos/</td>
+    <td>Detalhes/ Horários</td>
     <td>Consulta detalhes de suas estadias<br>
     Consulta reservas<br>
     Gerir horários	<br>
