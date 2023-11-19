@@ -144,7 +144,7 @@
      Faz pedidos de estadias <br>
      Solicita pedido de suspensão da estadia<br>
      Faz pagamentos mensais</td>
-    <td>Data</td>
+    <td>7</td>
   </tr>
 
   <tr> 
@@ -158,7 +158,7 @@
     Faz Pedido de Limpeza<br>
     Faz Pedido de Lavandaria<br>
     Atualizar Estado dos Pedidos<br></td>
-    <td>Data</td>
+    <td>11</td>
  </tr>
  <tr> 
     <td>01/12/2024</td>
@@ -170,7 +170,7 @@
     Consultar Pedidos de Limpeza<br>
     Consultar Pedidos de Lavandaria<br>
     Aceder a detalhes<br></td>
-    <td>Data</td>
+    <td>14</td>
  </tr>
  
 </table>
