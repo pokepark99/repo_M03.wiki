@@ -153,7 +153,7 @@ O projeto vai ter 3 Releases
     <td>01/12/2024</td>
     <td>visão 3</td>
     <td>Consultas detalhadas, pedidos terciários, gestão de horários<br>
-    <td>14</td>
+    <td>15</td>
  </tr>
  
 </table>
