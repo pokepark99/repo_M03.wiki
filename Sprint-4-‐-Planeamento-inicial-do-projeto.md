@@ -125,13 +125,13 @@
 
 ## Roteiro do projeto
 
-O projeto vai ter 3 Releases
+O projeto vai ter 3 Releases(visões)
 
 <table border="1">
  <tr> 
     <th>Data</th>
     <th>Release</th>
-     <th>Features
+     <th>Features(funcionalidades)
      </th>
     <th>Número Sprint</th>
     
