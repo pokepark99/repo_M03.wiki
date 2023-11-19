@@ -135,7 +135,7 @@
     
   </tr>
   <tr>
-    <td>01/06/2024 </td>
+    <td>26/06/2024 </td>
     <td>Pedidos/Check-in check-out/ Candidatura/ Pagamento</td>
     <td>Consulta detalhes da candidatura <br>
      Aprova os pedidos de estadias<br>
@@ -161,7 +161,7 @@
     <td>Data</td>
  </tr>
  <tr> 
-    <td>Data</td>
+    <td>01/12/2024</td>
     <td>Detalhes/ Horários</td>
     <td>Consulta detalhes de suas estadias<br>
     Consulta reservas<br>
