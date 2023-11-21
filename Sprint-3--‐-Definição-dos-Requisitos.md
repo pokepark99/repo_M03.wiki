@@ -47,31 +47,30 @@ As regras de negócio (RN) são dos pontos principais das decisões de negócios
 ## Requisitos não funcionais
 * **RNF01:** Os alunos irão necessitar de fazer login com a sua conta da escola para fazer uma candidatura;
     * **Detalhes Técnicos:**
-        • A autenticação será realizada por meio de login único (SSO) utilizando as credenciais da conta institucional da escola.
-        • Utilização de protocolos seguros, como HTTPS, para garantir a segurança das informações de login.
+        * A autenticação será realizada por meio de login único (SSO) utilizando as credenciais da conta institucional da escola.
+        * Utilização de protocolos seguros, como HTTPS, para garantir a segurança das informações de login.
 
 * **RNF02:** Opera em vários browsers tal como Chrome, Internet Explorer, Firefox e Opera, entre outros;
     * **Detalhes Técnicos:**
-        • Compatibilidade com os navegadores mais recentes e amplamente utilizados:
-        • Google Chrome (versão X ou superior)
-        • Mozilla Firefox (versão Y ou superior)
-        • Internet Explorer (versão Z ou superior)
-        • Opera (versão W ou superior)
-        • Utilização de práticas de desenvolvimento web responsivas para garantir uma experiência consistente em diferentes navegadores.
+        * Compatibilidade com os navegadores mais recentes e amplamente utilizados:
+        * Google Chrome (versão 70 ou superior)
+        * Mozilla Firefox (versão 63 ou superior)
+        * Internet Explorer (versão 11 ou superior)
+        * Opera (versão 57 ou superior)
+        * Utilização de práticas de desenvolvimento web responsivas para garantir uma experiência consistente em diferentes navegadores.
 
 * **RNF03:** Funciona em dispositivos mobile tal como em PCs;
     * **Detalhes Técnicos:**
-        • Design responsivo para garantir a adaptabilidade em diferentes tamanhos de tela, abrangendo dispositivos móveis e PCs.
-        • Testes em dispositivos específicos, incluindo smartphones e tablets populares, para garantir a funcionalidade em ambientes móveis.
+        * Design responsivo para garantir a adaptabilidade em diferentes tamanhos de tela, abrangendo dispositivos móveis e PCs.
+        * Testes em dispositivos específicos, incluindo smartphones e tablets populares, para garantir a funcionalidade em ambientes móveis.
 
 * **RNF04:** O sistema deve ser compatível com os padrões de acessibilidade para garantir uma experiência inclusiva. 
         * **Detalhes técnicos:** garantir que o software seja utilizado de forma eficaz por todas as pessoas, independentemente de suas habilidades físicas, sensoriais ou cognitivas. O sistema deve seguir as diretrizes e normas de acessibilidade, estabelecidas pelo W3C (World Wide Web Consortium), para garantir que pessoas com deficiência tenham igualdade de acesso e uso do software. Isso pode incluir a implementação de recursos como navegação por teclado, descrições de texto para elementos visuais, contraste adequado para pessoas com baixa visão, entre outras práticas que tornam o sistema acessível a todos.
 
 * **RNF05:** O tempo de resposta do sistema para consultas de estadia não deve exceder 3 segundos. 
     * **Detalhes Técnicos:**
-         • Implementação de um algoritmo de alocação de quartos que considere a prioridade para estadias curtas.
-        • Lógica no sistema que identifica quartos específicos reservados para estadias curtas e os torna prioritários durante o processo de reserva.
-
+        * Implementação de um algoritmo de alocação de quartos que considere a prioridade para estadias curtas.
+        * Lógica no sistema que identifica quartos específicos reservados para estadias curtas e os torna prioritários durante o processo de reserva.
 
 ## Pressupostos e Restrições
 * **PR01:** O processo de candidatura só suporta português e inglês;
