@@ -125,32 +125,35 @@
 
 ## Roteiro do projeto
 
+O projeto vai ter 3 Releases(visões)
+
 <table border="1">
  <tr> 
     <th>Data</th>
     <th>Release</th>
-     <th>Features
+     <th>Features(funcionalidades)
      </th>
     <th>Número Sprint</th>
     
   </tr>
   <tr>
-    <td>Data </td>
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
+    <td>26/06/2024 </td>
+    <td>visão 1</td>
+<td>Sistema dos pedidos(referentes à estadia) e Pagamentos</td>
+    <td>7</td>
   </tr>
+
   <tr> 
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
+    <td>01/08/2024</td>
+    <td>visão 2</td>
+    <td>sistema secundário pagamentos, ginásio/serviços de limpeza e outros pedidos<br>
+    <td>11</td>
  </tr>
  <tr> 
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
-    <td>Data</td>
+    <td>01/12/2024</td>
+    <td>visão 3</td>
+    <td>Consultas detalhadas, pedidos terciários, gestão de horários<br>
+    <td>15</td>
  </tr>
  
 </table>
