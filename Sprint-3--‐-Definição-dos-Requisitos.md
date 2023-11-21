@@ -65,7 +65,8 @@ As regras de negócio (RN) são dos pontos principais das decisões de negócios
         * Testes em dispositivos específicos, incluindo smartphones e tablets populares, para garantir a funcionalidade em ambientes móveis.
 
 * **RNF04:** O sistema deve ser compatível com os padrões de acessibilidade para garantir uma experiência inclusiva. 
-        * **Detalhes técnicos:** garantir que o software seja utilizado de forma eficaz por todas as pessoas, independentemente de suas habilidades físicas, sensoriais ou cognitivas. O sistema deve seguir as diretrizes e normas de acessibilidade, estabelecidas pelo W3C (World Wide Web Consortium), para garantir que pessoas com deficiência tenham igualdade de acesso e uso do software. Isso pode incluir a implementação de recursos como navegação por teclado, descrições de texto para elementos visuais, contraste adequado para pessoas com baixa visão, entre outras práticas que tornam o sistema acessível a todos.
+    
+    * **Detalhes técnicos:** garantir que o software seja utilizado de forma eficaz por todas as pessoas, independentemente de suas habilidades físicas, sensoriais ou cognitivas. O sistema deve seguir as diretrizes e normas de acessibilidade, estabelecidas pelo W3C (World Wide Web Consortium), para garantir que pessoas com deficiência tenham igualdade de acesso e uso do software. Isso pode incluir a implementação de recursos como navegação por teclado, descrições de texto para elementos visuais, contraste adequado para pessoas com baixa visão, entre outras práticas que tornam o sistema acessível a todos.
 
 * **RNF05:** O tempo de resposta do sistema para consultas de estadia não deve exceder 3 segundos. 
     * **Detalhes Técnicos:**
