@@ -43,6 +43,9 @@ As regras de negócio (RN) são dos pontos principais das decisões de negócios
 * **RN04:** O ginásio só suporta no máximo 10 pessoas no mesmo horário;
 * **RN05:** As reservas de estadia para estadias curtas (por exemplo, ocupação no verão) têm prioridade para quartos específicos.
 * **RN06:** O sistema deve notificar automaticamente os alunos sobre a aprovação ou recusa dos pedidos de estadia. 
+    * **Detalhes Técnicos:** 
+        * Implementação de um sistema de notificação automatizada que utiliza e-mails, mensagens no aplicativo ou outros meios de comunicação preferenciais dos alunos. 
+        * Integração com serviços de envio de e-mails ou notificações push para garantir entregas confiáveis e oportunas.
 
 ## Requisitos não funcionais
 * **RNF01:** Os alunos irão necessitar de fazer login com a sua conta da escola para fazer uma candidatura;
