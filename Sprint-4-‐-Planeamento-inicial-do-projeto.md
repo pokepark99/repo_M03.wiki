@@ -5,9 +5,7 @@
 ![Alt text](image-27.png)
 
 Os componentes funcionais têm requisitos técnicos diferentes.
-Os componentes "Faz pedidos de estadias" e "aprova pedidos de estadias" precisam ser acessíveis de qualquer lugar, sendo uma aplicação web acessivel e de fácil implementação.
-
-O principal requisito para o componente "PDV da cantina" é ser fácil, rápido e 100% de tempo de atividade nas horas das refeições.
+Os componentes "Faz pedidos de estadias" e "aprova pedidos de estadias" precisam ser acessíveis de qualquer lugar através de uma aplicação web acessivel, intuitiva, utilizando as ferramentas mais comuns e de fácil implementação para construir uma interface que permita aos estudantes solicitar os pedidos e à residencia aprovar os pedidos.
 
 
 
