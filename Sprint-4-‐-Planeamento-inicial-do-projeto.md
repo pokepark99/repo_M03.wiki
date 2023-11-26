@@ -2,6 +2,7 @@
 
 ## Arquitetura técnica
 
+![Alt text](image-27.png)
 
 ## Product Backlog preparação
 
