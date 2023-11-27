@@ -73,12 +73,12 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
 
 ### Testes de Aceitação para US1.07
 
-* **- Cenário: Aluno faz um pedido de estadia com dados válidos.**
-     1. Aluno faz login.
-     2. Aluno acede à secção de pedidos de estadia.
-     3. Aluno preenche os detalhes do pedido.
-     4. Verificar se o sistema regista corretamente o pedido.
-     5. Verificar se o aluno recebe uma notificação sobre o status do pedido.
+* **Cenário: Aluno faz um pedido de estadia com dados válidos.**
+     - Aluno faz login.
+     - Aluno acede à secção de pedidos de estadia.
+     - Aluno preenche os detalhes do pedido.
+     - Verificar se o sistema regista corretamente o pedido.
+     - Verificar se o aluno recebe uma notificação sobre o status do pedido.
 
 
 
