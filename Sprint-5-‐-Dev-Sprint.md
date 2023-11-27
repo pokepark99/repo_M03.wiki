@@ -1,6 +1,6 @@
 # Dev Sprint
 
-## Narrativas dos Casos de Uso 
+### Narrativa dos Casos de Uso C1.07
 
 <table border="1">
   <tr>
@@ -18,6 +18,13 @@
   </tr>
 </table>
 
+### Users stories for UC1.07
+
+### Testes de Aceitação para USX.X
+
+
+### Narrativa dos Casos de Uso C1.09
+
 <table border="1">
   <tr>
     <th>Faz Pedidos de Estadias (C1.07)</th>
@@ -34,6 +41,11 @@
   </tr>
 </table>
 
+### Users stories for UC1.09
+
+### Testes de Aceitação para USX.X
+
+
 <table border="1">
   <tr>
     <th>Consulta Reservas no Ginásio (C2.01)</th>
@@ -49,3 +61,6 @@
       A2. Em caso de erro no acesso, o sistema exibe uma mensagem de erro e oferece opções de recuperação.</td>
   </tr>
 </table>
+
+
+
