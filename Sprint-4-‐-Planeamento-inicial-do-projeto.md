@@ -2,6 +2,12 @@
 
 ## Arquitetura técnica
 
+![Alt text](image-27.png)
+
+Os componentes funcionais têm requisitos técnicos diferentes.
+Os componentes "Faz pedidos de estadias" e "aprova pedidos de estadias" são acessíveis através de uma aplicação web intuitiva, utilizando as ferramentas mais comuns e de fácil implementação para construir uma interface que permita aos estudantes solicitar os pedidos, a partir de qualquer lugar, e à residência aprovar os pedidos.
+
+
 
 ## Product Backlog preparação
 
