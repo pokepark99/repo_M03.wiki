@@ -10,13 +10,6 @@
 
 ############################################
 
-### Narrativa do UCX.X
-
-### User stories for UCX.X
-
-### Testes de Aceitação para USX.X 
-
-############################################
 
 ### Narrativa do UCX.X
 
