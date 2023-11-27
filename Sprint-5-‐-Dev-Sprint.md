@@ -81,20 +81,5 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
      5. Verificar se o aluno recebe uma notificação sobre o status do pedido.
 
 
-#### Faz Pagamentos Mensais (C1.09)
-<table border="1">
-  <tr>
-    <th>Fluxo Normal:</th>
-    <th>Fluxos Alternativos: </th>
-  </tr>
-  <tr>
-    <td>
-      1. O aluno acede à secção de pagamentos mensais na plataforma.<br>
-      2. O sistema exibe os detalhes dos pagamentos mensais do aluno, incluindo valores e datas.<br>
-      3. O aluno realiza o pagamento mensal conforme as instruções fornecidas pelo sistema.<br>
-      4. O sistema regista o pagamento e atualiza as informações de pagamento do aluno.</td>
-    <td>
-      A1. Se o aluno não tiver pagamentos mensais pendentes, o sistema informa que não há pagamentos a serem feitos.<br>
-      A2. Em caso de erro no acesso ou no processo de pagamento, o sistema exibe uma mensagem de erro e oferece opções de recuperação.</td>
-  </tr>
+
 
