@@ -1,8 +1,8 @@
 # Dev Sprint
 
-### Narrativa dos Casos de Uso C1.07
+### Narrativas, Users stories e Testes de Aceitação
 
-#### Gere Check-In e Check-Out (C1.04)
+#### Narrativa: Gere Check-In e Check-Out (C1.04)
 <table border="1">
   <tr>
     <td><strong>Fluxo Normal:</strong><br>
@@ -48,7 +48,7 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
 
 
 
-### Narrativa dos Casos de Uso C1.07
+### Narrativa: Faz pedidos de estadias C1.07
 
 #### Faz Pedidos de Estadias (C1.07)
 <table border="1">
