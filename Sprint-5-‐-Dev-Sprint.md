@@ -78,7 +78,7 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
 ### Testes de Aceitação para US1.07
 
 **1. Teste de Submissão de Pedido de Estadia Bem-Sucedido:**
-   * Eu, como aluno, acesso à secção de pedidos de estadia na plataforma.
+   * Eu, como aluno, acedo à secção de pedidos de estadia na plataforma.
    * Escolho fazer um novo pedido de estadia.
    * Preencho as informações necessárias, como datas e preferências do quarto.
    * O sistema aceita o pedido e mostra uma confirmação.
