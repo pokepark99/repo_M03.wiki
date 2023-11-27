@@ -84,7 +84,7 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
    * O sistema aceita o pedido e mostra uma confirmação.
    * Verifico que o pedido é registado no sistema.
 
-  **Teste de Consulta de Pedidos de Estadia:**
+  * **Teste de Consulta de Pedidos de Estadia:**
       * Após submeter o pedido, verifico a secção de consultas.
       * O sistema mostra corretamente o pedido de estadia recentemente realizado.
    
@@ -94,7 +94,7 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
    * Faço as alterações necessárias e confirmo as mudanças.
    * O sistema atualiza o pedido de estadia com as novas informações.
 
-   **Teste de Consulta de Estadia Atualizada:**
+   * **Teste de Consulta de Estadia Atualizada:**
       * Após a modificação do pedido, verifico se as alterações estão refletidas na secção de consultas.
       * O sistema mostra as informações atualizadas do pedido de estadia.
 
