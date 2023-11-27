@@ -23,7 +23,7 @@
 
 ### Users Stories for UC1.04
 
-Como aluno residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
+Como aluna residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
 
 ### Testes de Aceitação para US1.04
 
@@ -73,7 +73,7 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
 
 ### Users Stories for UC1.07
 
-Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, recebendo notificações sobre o status do meu pedido.
+Como aluna, eu quero poder fazer pedidos de estadia de forma fácil e rápida, recebendo notificações sobre o status do meu pedido.
 
 ### Testes de Aceitação para US1.07
 
