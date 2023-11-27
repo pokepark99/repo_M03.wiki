@@ -50,3 +50,5 @@
       A2. Em caso de erro no acesso ou no processo de pagamento, o sistema exibe uma mensagem de erro e oferece opções de recuperação.</td>
   </tr>
 
+
+
