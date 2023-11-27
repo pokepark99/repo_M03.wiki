@@ -1,6 +1,6 @@
 # Dev Sprint
 
-## Narrativas, Users stories e Testes de Aceitação
+## Narrativas, Users Stories e Testes de Aceitação
 
 ### Narrativa: Gere Check-In e Check-Out (C1.04)
 <table border="1">
@@ -49,6 +49,7 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
  **5. Teste de Tratamento de Erro durante Check-In ou Check-Out:**
    * Ao tentar realizar o check-in ou check-out com dados inválidos, o sistema mostra uma mensagem de erro.
    * Oferece opções para corrigir os dados e concluir a operação com sucesso.
+
 
 
 
