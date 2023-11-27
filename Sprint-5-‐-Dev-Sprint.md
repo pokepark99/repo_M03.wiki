@@ -36,16 +36,18 @@
 
 <table border="1">
   <tr>
-    <th>Consulta Reservas no Ginásio (C2.01)</th>
+    <th>Faz Pagamentos Mensais (C1.09)</th>
     <th></th>
   </tr>
   <tr>
     <td><strong>Fluxo Normal:</strong><br>
-      1. O aluno acede à secção de reservas no ginásio na plataforma.<br>
-      2. O sistema exibe as reservas do aluno, mostrando os horários e detalhes.<br>
-      3. O aluno confirma as informações e fecha a consulta.</td>
+      1. O aluno acede à secção de pagamentos mensais na plataforma.<br>
+      2. O sistema exibe os detalhes dos pagamentos mensais do aluno, incluindo valores e datas.<br>
+      3. O aluno realiza o pagamento mensal conforme as instruções fornecidas pelo sistema.<br>
+      4. O sistema regista o pagamento e atualiza as informações de pagamento do aluno.</td>
     <td><strong>Fluxos Alternativos:</strong><br>
-      A1. Se o aluno não tiver reservas registadas, o sistema informa que não há reservas disponíveis.<br>
-      A2. Em caso de erro no acesso, o sistema exibe uma mensagem de erro e oferece opções de recuperação.</td>
+      A1. Se o aluno não tiver pagamentos mensais pendentes, o sistema informa que não há pagamentos a serem feitos.<br>
+      A2. Em caso de erro no acesso ou no processo de pagamento, o sistema exibe uma mensagem de erro e oferece opções de recuperação.</td>
   </tr>
 </table>
+
