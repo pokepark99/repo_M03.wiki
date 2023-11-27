@@ -1,8 +1,8 @@
 # Dev Sprint
 
-### Narrativas, Users stories e Testes de Aceitação
+## Narrativas, Users stories e Testes de Aceitação
 
-#### Narrativa: Gere Check-In e Check-Out (C1.04)
+### Narrativa: Gere Check-In e Check-Out (C1.04)
 <table border="1">
   <tr>
     <td><strong>Fluxo Normal:</strong><br>
@@ -50,7 +50,7 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
 
 ### Narrativa: Faz pedidos de estadias C1.07
 
-#### Faz Pedidos de Estadias (C1.07)
+### Faz Pedidos de Estadias (C1.07)
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
