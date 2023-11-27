@@ -5,13 +5,17 @@
 ### Narrativa: Gere Check-In e Check-Out (C1.04)
 <table border="1">
   <tr>
-    <td><strong>Fluxo Normal:</strong><br>
+    <th>Fluxo Normal:</th>
+    <th>Fluxos Alternativos: </th>
+  </tr>
+  <tr>
+    <td>
       1. O aluno realiza o check-in ao chegar à residência, indicando a sua presença.<br>
       2. O sistema regista o check-in, atualizando o status do aluno para presente na residência.<br>
       3. Durante a estadia, o aluno pode consultar o seu status de check-in a qualquer momento.<br>
       4. Ao sair da residência, o aluno realiza o check-out, indicando a sua partida.<br>
       5. O sistema regista o check-out, atualizando o status do aluno para ausente na residência.</td>
-    <td><strong>Fluxos Alternativos:</strong><br>
+    <td>
       A1. Se o aluno não realizar o check-in no prazo estipulado, o sistema notifica sobre a ausência de registo.<br>
       A2. Em caso de erro no processo de check-in ou check-out, o sistema exibe uma mensagem de erro e oferece opções de correção.</td>
   </tr>
