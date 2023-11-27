@@ -6,10 +6,10 @@
 <table border="1">
   <tr>
     <td><strong>Fluxo Normal:</strong><br>
-      1. O aluno realiza o check-in ao chegar à residência, indicando sua presença.<br>
+      1. O aluno realiza o check-in ao chegar à residência, indicando a sua presença.<br>
       2. O sistema regista o check-in, atualizando o status do aluno para presente na residência.<br>
       3. Durante a estadia, o aluno pode consultar o seu status de check-in a qualquer momento.<br>
-      4. Ao sair da residência, o aluno realiza o check-out, indicando sua partida.<br>
+      4. Ao sair da residência, o aluno realiza o check-out, indicando a sua partida.<br>
       5. O sistema regista o check-out, atualizando o status do aluno para ausente na residência.</td>
     <td><strong>Fluxos Alternativos:</strong><br>
       A1. Se o aluno não realizar o check-in no prazo estipulado, o sistema notifica sobre a ausência de registo.<br>
@@ -26,16 +26,16 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
  **1. Teste de Check-In Bem-Sucedido:**
    * Eu acedo à plataforma.
    * Escolho realizar o check-in.
-   * O sistema regista meu check-in com sucesso.
+   * O sistema regista o meu check-in com sucesso.
    * O status é atualizado para "presente".
   
  **2. Teste de Consulta de Status:**
-   * Durante minha estadia, verifico o status de check-in.
+   * Durante a minha estadia, verifico o status de check-in.
    * O sistema exibe corretamente que estou "presente" na residência.
 
  **3. Teste de Check-Out Bem-Sucedido:**
    * Eu, como aluno, realizo o check-out ao sair da residência.
-   * O sistema regista meu check-out com sucesso.
+   * O sistema regista o meu check-out com sucesso.
    * O status é atualizado para "ausente".
 
  **4. Teste de Notificação de Ausência de Check-In:**
@@ -43,14 +43,13 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
    * Recebo uma notificação informando sobre a ausência de registo.
 
  **5. Teste de Tratamento de Erro durante Check-In ou Check-Out:**
-   * Ao tentar realizar o check-in ou check-out com dados inválidos, o sistema exibe uma mensagem de erro.
+   * Ao tentar realizar o check-in ou check-out com dados inválidos, o sistema mostra uma mensagem de erro.
    * Oferece opções para corrigir os dados e concluir a operação com sucesso.
 
 
 
 ### Narrativa: Faz pedidos de estadias C1.07
 
-### Faz Pedidos de Estadias (C1.07)
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
