@@ -3,10 +3,10 @@
 ## Narrativas, Users stories e Testes de Aceitação
 
 ### Narrativa: Gere Check-In e Check-Out (C1.04)
-<table border="1">
+<table border="1" style="width:100%">
   <tr>
-    <th>Fluxo Normal:</th>
-    <th>Fluxos Alternativos: </th>
+    <th style="width:50%">Fluxo Normal:</th>
+    <th style="width:50%">Fluxos Alternativos: </th>
   </tr>
   <tr>
     <td>
