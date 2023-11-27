@@ -82,7 +82,7 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
   * **Teste de Consulta de Pedidos de Estadia:**
       * Após submeter o pedido, verifico a secção de consultas.
       * O sistema mostra corretamente o pedido de estadia recentemente realizado.
-   
+
 **2. Teste de Modificação de Pedido de Estadia:**
    * Eu, como aluno, decido fazer alterações no pedido de estadia já submetido.
    * Acedo à secção de pedidos e escolho a opção de modificar o pedido.
@@ -101,8 +101,4 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
 
    * **Teste de Notificação de Cancelamento:**
       * Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
-
-
-
-
 
