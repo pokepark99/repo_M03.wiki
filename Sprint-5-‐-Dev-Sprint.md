@@ -76,12 +76,36 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
 
 ### Testes de Aceitação para US1.07
 
-* **Cenário: Aluno faz um pedido de estadia com dados válidos.**
-     - Aluno faz login.
-     - Aluno acede à secção de pedidos de estadia.
-     - Aluno preenche os detalhes do pedido.
-     - Verificar se o sistema regista corretamente o pedido.
-     - Verificar se o aluno recebe uma notificação sobre o status do pedido.
+**1. Teste de Submissão de Pedido de Estadia Bem-Sucedido:**
+   * Eu, como aluno, acesso à secção de pedidos de estadia na plataforma.
+   * Escolho fazer um novo pedido de estadia.
+   * Preencho as informações necessárias, como datas e preferências do quarto.
+   * O sistema aceita o pedido e mostra uma confirmação.
+   * Verifico que o pedido é registado no sistema.
+
+  **Teste de Consulta de Pedidos de Estadia:**
+      * Após submeter o pedido, verifico a secção de consultas.
+      * O sistema mostra corretamente o pedido de estadia recentemente realizado.
+   
+**2. Teste de Modificação de Pedido de Estadia:**
+   * Eu, como aluno, decido fazer alterações no pedido de estadia já submetido.
+   * Acedo à secção de pedidos e escolho a opção de modificar o pedido.
+   * Faço as alterações necessárias e confirmo as mudanças.
+   * O sistema atualiza o pedido de estadia com as novas informações.
+
+   **Teste de Consulta de Estadia Atualizada:**
+      * Após a modificação do pedido, verifico se as alterações estão refletidas na secção de consultas.
+      * O sistema mostra as informações atualizadas do pedido de estadia.
+
+**3. Teste de Cancelamento de Pedido de Estadia:**
+   * Eu, como aluno, decido cancelar um pedido de estadia já submetido.
+   * Acedo à secção de pedidos e escolho a opção de cancelar o pedido.
+   * Confirmação é solicitada antes do cancelamento definitivo.
+   * O sistema cancela o pedido de estadia e mostra uma confirmação.
+
+**Teste de Notificação de Cancelamento:**
+* Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
+
 
 
 
