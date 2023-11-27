@@ -28,7 +28,7 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
 ### Testes de Aceitação para US1.04
 
  **1. Teste de Check-In Bem-Sucedido:**
-   * Eu acedo à plataforma.
+   * Acedo à plataforma.
    * Escolho realizar o check-in.
    * O sistema regista o meu check-in com sucesso.
    * O status é atualizado para "presente".
@@ -38,7 +38,7 @@ Como aluno residente na universidade, desejo realizar o check-in e check-out de 
    * O sistema exibe corretamente que estou "presente" na residência.
 
  **3. Teste de Check-Out Bem-Sucedido:**
-   * Eu, como aluno, realizo o check-out ao sair da residência.
+   * Como aluna, realizo o check-out ao sair da residência.
    * O sistema regista o meu check-out com sucesso.
    * O status é atualizado para "ausente".
 
@@ -78,7 +78,7 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
 ### Testes de Aceitação para US1.07
 
 **1. Teste de Submissão de Pedido de Estadia Bem-Sucedido:**
-   * Eu, como aluno, acedo à secção de pedidos de estadia na plataforma.
+   * Como aluna, acedo à secção de pedidos de estadia na plataforma.
    * Escolho fazer um novo pedido de estadia.
    * Preencho as informações necessárias, como datas e preferências do quarto.
    * O sistema aceita o pedido e mostra uma confirmação.
@@ -89,7 +89,7 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
       * O sistema mostra corretamente o pedido de estadia recentemente realizado.
    
 **2. Teste de Modificação de Pedido de Estadia:**
-   * Eu, como aluno, decido fazer alterações no pedido de estadia já submetido.
+   * Como aluna, decido fazer alterações no pedido de estadia já submetido.
    * Acedo à secção de pedidos e escolho a opção de modificar o pedido.
    * Faço as alterações necessárias e confirmo as mudanças.
    * O sistema atualiza o pedido de estadia com as novas informações.
@@ -99,13 +99,13 @@ Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
       * O sistema mostra as informações atualizadas do pedido de estadia.
 
 **3. Teste de Cancelamento de Pedido de Estadia:**
-   * Eu, como aluno, decido cancelar um pedido de estadia já submetido.
+   * Como aluna, decido cancelar um pedido de estadia já submetido.
    * Acedo à secção de pedidos e escolho a opção de cancelar o pedido.
    * Confirmação é solicitada antes do cancelamento definitivo.
    * O sistema cancela o pedido de estadia e mostra uma confirmação.
 
-**Teste de Notificação de Cancelamento:**
-* Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
+   * **Teste de Notificação de Cancelamento:**
+     * Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
 
 
 
