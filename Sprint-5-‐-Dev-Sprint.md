@@ -19,7 +19,33 @@
 
 ### Users stories for UC1.04
 
-### Testes de Aceitação para USX.X
+Como aluno residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
+
+### Testes de Aceitação para US1.04
+
+* **1. Teste de Check-In Bem-Sucedido:**
+   - Eu acedo à plataforma.
+   - Escolho realizar o check-in.
+   - O sistema regista meu check-in com sucesso.
+   - O status é atualizado para "presente".
+  
+* **2. Teste de Consulta de Status:**
+   - Durante minha estadia, verifico o status de check-in.
+   - O sistema exibe corretamente que estou "presente" na residência.
+
+* **3. Teste de Check-Out Bem-Sucedido:**
+   - Eu, como aluno, realizo o check-out ao sair da residência.
+   - O sistema regista meu check-out com sucesso.
+   - O status é atualizado para "ausente".
+
+* **4. Teste de Notificação de Ausência de Check-In:**
+   - Não realizo o check-in no prazo estipulado.
+   - Recebo uma notificação informando sobre a ausência de registo.
+
+* **5. Teste de Tratamento de Erro durante Check-In ou Check-Out:**
+   - Ao tentar realizar o check-in ou check-out com dados inválidos, o sistema exibe uma mensagem de erro.
+   - Oferece opções para corrigir os dados e concluir a operação com sucesso.
+
 
 
 ### Narrativa dos Casos de Uso C1.07
@@ -43,7 +69,17 @@
 
 ### Users stories for UC1.07
 
-### Testes de Aceitação para USX.X
+Como aluno, eu quero poder fazer pedidos de estadia de forma fácil e rápida, recebendo notificações sobre o status do meu pedido.
+
+### Testes de Aceitação para US1.07
+
+* **- Cenário: Aluno faz um pedido de estadia com dados válidos.**
+     1. Aluno faz login.
+     2. Aluno acede à secção de pedidos de estadia.
+     3. Aluno preenche os detalhes do pedido.
+     4. Verificar se o sistema regista corretamente o pedido.
+     5. Verificar se o aluno recebe uma notificação sobre o status do pedido.
+
 
 #### Faz Pagamentos Mensais (C1.09)
 <table border="1">
