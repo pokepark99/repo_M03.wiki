@@ -142,11 +142,15 @@
   ## Interface Mockups
 
   ### Mockup para UC1.04
-
+  Gere check-in e check-out(pedidos de check-in/check-out)
+![Alt text](image-29.png)
 
   ### Mockup para UC1.07
-  
-![Alt text](image-29.png)
+  Faz Pedidos de Estadia
+
+  ![Alt text](image-28.png)
+
+
 
 
   ## Diagrama de Estados para Pedido Estadia
