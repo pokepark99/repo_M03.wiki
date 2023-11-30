@@ -145,6 +145,8 @@
 
 
   ### Mockup para UC1.07
+  
+![Alt text](image-29.png)
 
 
   ## Diagrama de Estados para Pedido Estadia
