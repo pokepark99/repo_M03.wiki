@@ -1,8 +1,11 @@
 # Dev Sprint
 
-## Narrativas, Users Stories e Testes de Aceitação
 
-### Narrativa: Gere Check-In e Check-Out (C1.04)
+# Planeamento da sprint e desenvolvimento
+
+## Use case: Gere check-in e check-out (UC1.04)
+
+### Narrativa de C1.04
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
@@ -21,11 +24,12 @@
   </tr>
 </table>
 
-### Users Stories for UC1.04
+### Users Stories para UC1.04
 
-Como aluna residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
+**US1.1a** Como aluna residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
 
-### Testes de Aceitação para US1.04
+
+### Testes de Aceitação para US1.1a
 
  **1. Teste de Check-In Bem-Sucedido:**
    * Acedo à plataforma.
@@ -51,7 +55,7 @@ Como aluna residente na universidade, desejo realizar o check-in e check-out de 
    * Oferece opções para corrigir os dados e concluir a operação com sucesso.
 
 
-
+## Use case: Faz Pedidos de Estadia (UC1.07)
 
 ### Narrativa: Faz pedidos de estadias C1.07
 
@@ -71,11 +75,11 @@ Como aluna residente na universidade, desejo realizar o check-in e check-out de 
   </tr>
 </table>
 
-### Users Stories for UC1.07
+### Users Stories para UC1.07
 
-Como aluna, eu quero poder fazer pedidos de estadia de forma fácil e rápida, recebendo notificações sobre o status do meu pedido.
+**US2.1a** Como aluna, eu quero poder fazer pedidos de estadia de forma fácil e rápida, recebendo notificações sobre o status do meu pedido.
 
-### Testes de Aceitação para US1.07
+### Testes de Aceitação para US2.1a
 
 **1. Teste de Submissão de Pedido de Estadia Bem-Sucedido:**
    * Como aluna, acedo à secção de pedidos de estadia na plataforma.
@@ -107,7 +111,40 @@ Como aluna, eu quero poder fazer pedidos de estadia de forma fácil e rápida, r
    * **Teste de Notificação de Cancelamento:**
      * Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
 
+### Planeamento da Sprint
+
+<table border="1">
+ <tr> 
+    <th>UC</th>
+    <th>UC Story</th>
+    <th>Fluxos</th>
+    <th>Estimativa</th>
+    <th> 5th SB</th>
+  </tr>
+  <tr>
+    <td>1.1</td>
+    <td>1.1a</td>
+    <td>   </td>
+    <td>  </td>
+    <td>   </td>
+  </tr>
+  <tr>
+    <td>2.1</td>
+    <td>2.1a</td>
+    <td>   </td>
+    <td>   </td>
+    <td>   </td>
+  </tr>
+  </table>
+
+  ## Interface Mockups
+
+  ### Mockup para UC1.04
 
 
+  ### Mockup para UC1.07
+
+
+  ## Diagrama de Estados para Pedido Estadia
 
 
