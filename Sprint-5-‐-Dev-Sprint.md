@@ -113,7 +113,7 @@
    * **Teste de Notificação de Cancelamento:**
      * Após o cancelamento, verifico se recebo uma notificação confirmando o cancelamento do pedido de estadia.
 
-### Planeamento da Sprint
+## Planeamento da Sprint
 
 <table border="1">
  <tr> 
