@@ -165,4 +165,4 @@ O projeto vai ter 3 Releases(visões)
 </table>
 
 ## Modelo de Classe
-![Diagrama Classes](<Diagrama Classes.png>)
+![Diagrama Classes](DiagClasses.png)
