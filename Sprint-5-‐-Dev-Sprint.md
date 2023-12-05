@@ -28,8 +28,6 @@
 
 **US1.1a** Como aluna residente na universidade, desejo realizar o check-in e check-out de forma rápida e eficiente para informar a minha presença ou saída da residência.
 
-/////dividor em check in e check out
-
 
 ### Testes de Aceitação para US1.1a
 
