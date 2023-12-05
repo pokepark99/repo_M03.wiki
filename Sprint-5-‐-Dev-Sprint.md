@@ -70,8 +70,8 @@
       2. O sistema guia o aluno na criação do pedido, selecionando o período e tipo de estadia.<br>
       3. O aluno confirma o pedido e recebe uma notificação automática de sucesso.</td>
     <td>
-      A1. Se o aluno tentar fazer um pedido sem login, o sistema redireciona-o para a autenticação.<br>
-      A2. Em caso de falha no processamento do pedido, o sistema notifica o aluno sobre o problema.</td>
+      B1. Se o aluno tentar fazer um pedido sem login, o sistema redireciona-o para a autenticação.<br>
+      B2. Em caso de falha no processamento do pedido, o sistema notifica o aluno sobre o problema.</td>
   </tr>
 </table>
 
@@ -123,17 +123,17 @@
   </tr>
   <tr>
     <td>1.1</td>
-    <td>1.1a</td>
-    <td>   </td>
-    <td>  </td>
-    <td>   </td>
+    <td>1.1a Realizar o Check-in e Check-out</td>
+    <td>  FN, A1, A2 </td>
+    <td> 4d</td>
+    <td> </td>
   </tr>
   <tr>
     <td>2.1</td>
-    <td>2.1a</td>
-    <td>   </td>
-    <td>   </td>
-    <td>   </td>
+    <td>2.1a Fazer Pedidos de Estadia</td>
+    <td>  FN, B1, B2 </td>
+    <td> 3d</td>
+    <td> X </td>
   </tr>
   </table>
 
