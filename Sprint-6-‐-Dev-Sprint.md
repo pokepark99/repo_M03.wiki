@@ -1,10 +1,5 @@
 # Dev Sprint
 
-## Fluxos 
-## Testes
-## Mockups
-## Diagrama de Sequencia
-
 ## Use case: [nome] (UCx.xx)
 
 ### Narrativa de Cx.xx
