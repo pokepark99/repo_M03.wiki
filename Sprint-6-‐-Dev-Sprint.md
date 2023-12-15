@@ -28,6 +28,13 @@
 
 **US3.1a** Como aluna, desejo poder consultar os detalhes da minha candidatura para acompanhar o processo, garantindo que, ao visualizar os detalhes, possa verificar informações corretas, atualizar os dados quando necessário e aceder ao histórico de alterações.
 
+**US3.1b** Como aluna, desejo poder visualizar o status da minha candidatura de forma rápida e clara, para acompanhar o andamento do processo, sem a necessidade de aceder a detalhes específicos.
+
+**US3.1c** Como aluna, quero receber notificações automáticas quando houver atualizações importantes no status da minha candidatura, para estar sempre informada sobre mudanças relevantes.
+
+**US3.1d** Como aluna, gostaria de poder solicitar alterações nos dados da minha candidatura diretamente pela plataforma, para garantir que as informações estejam sempre atualizadas e precisas.
+
+
 ### Testes de Aceitação para US3.1a
 
  **1. Teste de Visualização de Detalhes de Candidatura:**
@@ -83,7 +90,40 @@
 
 **US4.1a** Como aluna, gostaria de aceder facilmente à secção de pagamentos mensais na plataforma da residência universitária, para que eu possa verificar os detalhes dos meus pagamentos mensais, incluindo valores e datas, e assim, realizar o pagamento mensal de forma eficiente e sem complicações.
 
+**US4.1b** Como aluna, desejo receber lembretes automáticos sobre o vencimento dos pagamentos mensais, para evitar atrasos e garantir que eu cumpra as datas de pagamento estabelecidas.
+
+**US4.1c** Como aluna, quero poder escolher entre diferentes métodos de pagamento na plataforma de pagamentos mensais, proporcionando flexibilidade e conveniência no processo de pagamento das mensalidades.
+
+**US4.1d** Como aluna, gostaria de ter acesso a um histórico detalhado dos meus pagamentos mensais anteriores na plataforma, para poder acompanhar e verificar todas as transações realizadas ao longo do tempo.
+
+
 ### Testes de Aceitação para US4.1a
+
+ **1. Teste de Visualização de Detalhes de Pagamentos Mensais:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * Verificar se os detalhes dos pagamentos mensais, incluindo valores e datas, são exibidos corretamente.
+
+ **2. Teste de Pagamento Mensal Bem-Sucedido:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * O aluno realiza o pagamento mensal conforme as instruções fornecidas pelo sistema.
+   * Verificar se o sistema regista o pagamento corretamente e atualiza as informações de pagamento do aluno.
+
+ **3. Teste de Mensagem sem Pagamentos Pendentes:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * Verificar se o sistema informa que não há pagamentos mensais pendentes, caso não haja.
+
+ **4. Teste de Recuperação de Erro no Acesso:**
+   * O aluno não autenticado tenta aceder à secção de pagamentos mensais.
+   * Verificar se o sistema exibe uma mensagem de erro apropriada e oferece opções de recuperação.
+
+ **5. Teste de Recuperação de Erro no Processo de Pagamento:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * O aluno tenta realizar o pagamento, mas ocorre um erro.
+   * Verificar se o sistema exibe uma mensagem de erro apropriada e oferece opções de recuperação.
 
 ## Planeamento da Sprint
 
