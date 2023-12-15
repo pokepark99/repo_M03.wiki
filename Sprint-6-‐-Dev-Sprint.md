@@ -138,15 +138,57 @@
   <tr>
     <td>C1.01</td>
     <td>3.1a</td>
-    <td>FN, A1, A2   </td>
+    <td></td>
+    <td>  </td>
+    <td>   </td>
+  </tr>
+ <tr>
+    <td>C1.01</td>
+    <td>3.1b</td>
+    <td></td>
     <td>  </td>
     <td>   </td>
   </tr>
   <tr>
-    <td>x.x</td>
-    <td>x.xx</td>
+    <td>C1.01</td>
+    <td>3.1c</td>
+    <td></td>
+    <td>  </td>
     <td>   </td>
+  </tr>
+  <tr>
+    <td>C1.01</td>
+    <td>3.1d</td>
+    <td></td>
+    <td>  </td>
     <td>   </td>
+  </tr>
+  <tr>
+    <td>C1.09</td>
+    <td>4.1a</td>
+    <td></td>
+    <td>  </td>
+    <td>   </td>
+  </tr>
+  <tr>
+    <td>C1.09</td>
+    <td>4.1b</td>
+    <td></td>
+    <td>  </td>
+    <td>   </td>
+  </tr>
+  <tr>
+    <td>C1.09</td>
+    <td>4.1c</td>
+    <td></td>
+    <td>  </td>
+    <td>   </td>
+  </tr>
+  <tr>
+    <td>C1.09</td>
+    <td>4.1d</td>
+    <td></td>
+    <td>  </td>
     <td>   </td>
   </tr>
   </table>
