@@ -56,9 +56,9 @@
    * Verificar se o histórico da candidatura é exibido corretamente.
 
 
-## Use case: [nome] (UC1.09)
+## Use case: Faz pagamentos mensais (UC1.09)
 
-### Narrativa de Cx.xx
+### Narrativa de C1.09
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
@@ -73,7 +73,7 @@
   </tr>
 </table>
 
-### Users Stories para UC1.04
+### Users Stories para UC1.09
 
 **USx.xx** . . .
 
@@ -84,15 +84,15 @@
 <table border="1">
  <tr> 
     <th>UC</th>
-    <th>UC Story</th>
+    <th>User Story</th>
     <th>Fluxos</th>
     <th>Estimativa</th>
     <th> xth SB</th>
   </tr>
   <tr>
-    <td>x.x</td>
-    <td>x.xx</td>
-    <td>   </td>
+    <td>C1.01</td>
+    <td>3.1a</td>
+    <td>FN, A1, A2   </td>
     <td>  </td>
     <td>   </td>
   </tr>
