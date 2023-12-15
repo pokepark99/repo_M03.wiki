@@ -85,6 +85,32 @@
 
 ### Testes de Aceitação para US4.1a
 
+ **1. Teste de Visualização de Detalhes de Pagamentos Mensais:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * Verificar se os detalhes dos pagamentos mensais, incluindo valores e datas, são exibidos corretamente.
+
+ **2. Teste de Pagamento Mensal Bem-Sucedido:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * O aluno realiza o pagamento mensal conforme as instruções fornecidas pelo sistema.
+   * Verificar se o sistema regista o pagamento corretamente e atualiza as informações de pagamento do aluno.
+
+ **3. Teste de Mensagem sem Pagamentos Pendentes:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * Verificar se o sistema informa que não há pagamentos mensais pendentes, caso não haja.
+
+ **4. Teste de Recuperação de Erro no Acesso:**
+   * O aluno não autenticado tenta aceder à secção de pagamentos mensais.
+   * Verificar se o sistema exibe uma mensagem de erro apropriada e oferece opções de recuperação.
+
+ **5. Teste de Recuperação de Erro no Processo de Pagamento:**
+   * O aluno executa login.
+   * O aluno acede à secção de pagamentos mensais na plataforma.
+   * O aluno tenta realizar o pagamento, mas ocorre um erro.
+   * Verificar se o sistema exibe uma mensagem de erro apropriada e oferece opções de recuperação.
+
 ## Planeamento da Sprint
 
 <table border="1">
