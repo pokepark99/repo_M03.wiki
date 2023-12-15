@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <td>
-      1. O aluno realiza login.<br>
+      1. O aluno executa login.<br>
       2. O aluno acede à secção dos detalhes da candidatura.<br>
       3. O sistema exibe os detalhes da candidatura do aluno.<br>
       4. O aluno tem a opção de atualizar as informações da candidatura, se necessário.<br>
@@ -30,28 +30,28 @@
 
 ### Testes de Aceitação para US3.1a
 
- **1. Teste de consulta de candidatura registada bem sucedida:**
-   * Aluno realiza login.
+ **1. Teste de Visualização de Detalhes de Candidatura:**
+   * Aluno executa login.
    * Aluno acede a secção de detalhes da candidatura.
    * Verificar se os detalhes da candidatura são exibidos corretamente.
 
- **2. Aluno sem candidatura registada:**
-   * Aluno realiza login.
+ **2. Teste de Mensagem sem Candidatura Registada:**
+   * Aluno executa login.
    * Aluno tenta aceder à secção de detalhes da candidatura.
    * Verificar se é exibida uma mensagem informando que o aluno não tem candidatura registada.
 
- **3. Acesso não autorizado:**
+ **3. Teste de Acesso Não Autorizado:**
    * Utilizador não autenticado tenta aceder à secção de detalhes da candidatura.
    * Verificar se é redirecionado para a página de login.
 
- **4. Atualização de detalhes da candidatura:**
-   * Aluno realiza login.
+ **4. Teste de Atualização de Detalhes da Candidatura:**
+   * Aluno executa login.
    * Aluno acede à secção de detalhes da candidatura.
    * Aluno atualiza informações na candidatura.
    * Verificar se as informações são atualizadas corretamente.
 
- **5. Visualização de histórico de candidatura:**
-   * Aluno realiza login.
+ **5. Teste de Visualização de Histórico de Candidatura:**
+   * Aluno executa login.
    * Aluno acede à secção de histórico da candidatura.
    * Verificar se o histórico da candidatura é exibido corretamente.
 
