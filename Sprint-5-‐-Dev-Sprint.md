@@ -129,7 +129,7 @@
     <td> </td>
   </tr>
   <tr>
-    <td>C2.07</td>
+    <td>C1.07</td>
     <td>2.1a Fazer Pedidos de Estadia</td>
     <td>  FN, B1, B2 </td>
     <td> 3d</td>
