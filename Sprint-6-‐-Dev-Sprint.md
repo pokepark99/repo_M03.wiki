@@ -1,6 +1,6 @@
 # Dev Sprint
 
-## Use case: [nome] (UCx.xx)
+## Use case: Consulta detalhes da candidatura (UC1.01)
 
 ### Narrativa de C1.01
 <table border="1">
