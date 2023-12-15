@@ -23,9 +23,9 @@
 
 ### Users Stories para UC1.01
 
-**US1.01** Como aluna, quero poder consultar os detalhes da minha candidatura para acompanhar o processo.
+**US3.1a** Como aluna, quero poder consultar os detalhes da minha candidatura para acompanhar o processo.
 
-### Testes de Aceitação para USx.xx
+### Testes de Aceitação para US3.1a
 
 ## Use case: [nome] (UCx.xx)
 
