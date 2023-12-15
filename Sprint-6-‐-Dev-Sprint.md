@@ -79,8 +79,8 @@
       4. O sistema regista o pagamento e atualiza as informações de pagamento do aluno.
     </td>
     <td>
-      A1. Se o aluno não tiver pagamentos mensais pendentes, o sistema informa que não há pagamentos a serem feitos.<br>
-      A2. Em caso de erro no acesso ou no processo de pagamento, o sistema exibe uma mensagem de erro e oferece opções de recuperação.
+      B1. Se o aluno não tiver pagamentos mensais pendentes, o sistema informa que não há pagamentos a serem feitos.<br>
+      B2. Em caso de erro no acesso ou no processo de pagamento, o sistema exibe uma mensagem de erro e oferece opções de recuperação.
     </td>
   </tr>
 </table>
