@@ -27,32 +27,33 @@
 
 ### Testes de Aceitação para US3.1a
 
- **1. Teste de consulta de candidatura registada bem sucedida.**
+ **1. Teste de consulta de candidatura registada bem sucedida:**
    * Aluno realiza login.
    * Aluno acede a secção de detalhes da candidatura.
    * Verificar se os detalhes da candidatura são exibidos corretamente.
 
- **2. Aluno sem candidatura registada.**
+ **2. Aluno sem candidatura registada:**
    * Aluno realiza login.
    * Aluno tenta aceder à secção de detalhes da candidatura.
    * Verificar se é exibida uma mensagem informando que o aluno não tem candidatura registada.
 
- **3. Acesso não autorizado.**
+ **3. Acesso não autorizado:**
    * Utilizador não autenticado tenta aceder à secção de detalhes da candidatura.
    * Verificar se é redirecionado para a página de login.
 
- **4. Atualização de detalhes da candidatura**
+ **4. Atualização de detalhes da candidatura:**
    * Aluno realiza login.
    * Aluno acede à secção de detalhes da candidatura.
    * Aluno atualiza informações na candidatura.
    * Verificar se as informações são atualizadas corretamente.
 
- **5. Visualização de histórico de candidatura.**
+ **5. Visualização de histórico de candidatura:**
    * Aluno realiza login.
    * Aluno acede à secção de histórico da candidatura.
    * Verificar se o histórico da candidatura é exibido corretamente.
 
-## Use case: [nome] (UCx.xx)
+
+## Use case: [nome] (UC1.09)
 
 ### Narrativa de Cx.xx
 <table border="1">
