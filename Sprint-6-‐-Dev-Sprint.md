@@ -6,18 +6,20 @@
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
-    <th>Fluxos Alternativos: </th>
+    <th>Fluxos Alternativos:</th>
   </tr>
   <tr>
     <td>
       1. Aluno realiza login.<br>
       2. Aluno acede à secção de detalhes da candidatura.<br>
-      3. Sistema exibe os detalhes da candidatura do aluno.</td>
+      3. Sistema exibe os detalhes da candidatura do aluno.
+    </td>
     <td>
-      A1: Se não houver candidatura registada, o sistema informa que não há candidatura registada.</td>
+      A1: Se não houver candidatura registada, o sistema informa que não há candidatura registada.
     </td>
   </tr>
 </table>
+
 
 ### Users Stories para UC1.01
 
