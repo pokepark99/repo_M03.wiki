@@ -2,7 +2,7 @@
 
 ## Use case: [nome] (UCx.xx)
 
-### Narrativa de Cx.xx
+### Narrativa de C1.01
 <table border="1">
   <tr>
     <th>Fluxo Normal:</th>
@@ -10,14 +10,17 @@
   </tr>
   <tr>
     <td>
-    . . .
+      1. Aluno realiza login.
+      2. Aluno acede à secção de detalhes da candidatura.
+      3. Sistema exibe os detalhes da candidatura do aluno.
+
     <td>
-    . . .
+      A1: Se não houver candidatura registada, o sistema informa que não há candidatura registada.
     </td>
   </tr>
 </table>
 
-### Users Stories para UC1.04
+### Users Stories para UC1.01
 
 **USx.xx** . . .
 
