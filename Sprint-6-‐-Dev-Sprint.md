@@ -23,7 +23,7 @@
 
 ### Users Stories para UC1.01
 
-**USx.xx** . . .
+**US1.01** Como aluna, quero poder consultar os detalhes da minha candidatura para acompanhar o processo.
 
 ### Testes de Aceitação para USx.xx
 
