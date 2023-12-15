@@ -116,20 +116,20 @@
 <table border="1">
  <tr> 
     <th>UC</th>
-    <th>UC Story</th>
+    <th>User Story</th>
     <th>Fluxos</th>
     <th>Estimativa</th>
     <th> 5th SB</th>
   </tr>
   <tr>
-    <td>1.1</td>
+    <td>C1.01</td>
     <td>1.1a Realizar o Check-in e Check-out</td>
     <td>  FN, A1, A2 </td>
     <td> 4d</td>
     <td> </td>
   </tr>
   <tr>
-    <td>2.1</td>
+    <td>C2.07</td>
     <td>2.1a Fazer Pedidos de Estadia</td>
     <td>  FN, B1, B2 </td>
     <td> 3d</td>
