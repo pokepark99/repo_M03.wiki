@@ -5,17 +5,20 @@
 ### Narrativa de C1.01
 <table border="1">
   <tr>
-    <th>Fluxo Normal:</th>
+    <th>Fluxo Principal:</th>
     <th>Fluxos Alternativos:</th>
   </tr>
   <tr>
     <td>
-      1. Aluno realiza login.<br>
-      2. Aluno acede à secção de detalhes da candidatura.<br>
-      3. Sistema exibe os detalhes da candidatura do aluno.
+      1. O aluno realiza login.<br>
+      2. O aluno acede à secção dos detalhes da candidatura.<br>
+      3. O sistema exibe os detalhes da candidatura do aluno.<br>
+      4. O aluno tem a opção de atualizar as informações da candidatura, se necessário.<br>
+      5. O aluno pode aceder à secção de histórico da candidatura para visualizar as alterações ao longo do tempo.
     </td>
     <td>
-      A1: Se não houver candidatura registada, o sistema informa que não há candidatura registada.
+      A1: Se não houver candidatura registada, o sistema informa que não há candidatura disponível.<br>
+      A2: Se um utilizador não autenticado tentar aceder à secção de detalhes da candidatura, o sistema redireciona para a página de login.
     </td>
   </tr>
 </table>
