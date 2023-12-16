@@ -195,7 +195,8 @@
 
   ## Interface Mockups
 
-  ### Mockup para UCx.xx
+  ### Mockup para UC1.01
+  Consulta detalhes da candidatura
 
   ### Mockup para UC1.09
   Faz pagamentos mensais
