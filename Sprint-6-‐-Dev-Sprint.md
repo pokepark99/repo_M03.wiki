@@ -160,35 +160,35 @@
     <td>C1.01</td>
     <td>3.1d</td>
     <td>FN</td>
-    <td> 4d </td>
-    <td>  X </td>
-  </tr>
-  <tr>
-    <td>C1.09</td>
-    <td>4.1a</td>
-    <td></td>
-    <td>  </td>
+    <td> 3d </td>
     <td>   </td>
   </tr>
   <tr>
     <td>C1.09</td>
+    <td>4.1a</td>
+    <td>FN, B2</td>
+    <td> 6d </td>
+    <td>  X </td>
+  </tr>
+  <tr>
+    <td>C1.09</td>
     <td>4.1b</td>
-    <td></td>
-    <td>  </td>
+    <td>FN</td>
+    <td> 2d </td>
     <td>   </td>
   </tr>
   <tr>
     <td>C1.09</td>
     <td>4.1c</td>
-    <td></td>
-    <td>  </td>
-    <td>   </td>
+    <td>FN</td>
+    <td> 3d </td>
+    <td>  X </td>
   </tr>
   <tr>
     <td>C1.09</td>
     <td>4.1d</td>
-    <td></td>
-    <td>  </td>
+    <td>FN</td>
+    <td> 3d </td>
     <td>   </td>
   </tr>
   </table>
