@@ -133,35 +133,35 @@
     <th>User Story</th>
     <th>Fluxos</th>
     <th>Estimativa</th>
-    <th> xth SB</th>
+    <th> 6th SB</th>
   </tr>
   <tr>
     <td>C1.01</td>
     <td>3.1a</td>
-    <td></td>
-    <td>  </td>
-    <td>   </td>
+    <td>FN, A1, A2</td>
+    <td> 5d </td>
+    <td>  X </td>
   </tr>
  <tr>
     <td>C1.01</td>
     <td>3.1b</td>
-    <td></td>
-    <td>  </td>
+    <td> FN</td>
+    <td> 3d </td>
     <td>   </td>
   </tr>
   <tr>
     <td>C1.01</td>
     <td>3.1c</td>
-    <td></td>
-    <td>  </td>
+    <td> FN</td>
+    <td> 2d </td>
     <td>   </td>
   </tr>
   <tr>
     <td>C1.01</td>
     <td>3.1d</td>
-    <td></td>
-    <td>  </td>
-    <td>   </td>
+    <td>FN</td>
+    <td> 4d </td>
+    <td>  X </td>
   </tr>
   <tr>
     <td>C1.09</td>
