@@ -12,4 +12,4 @@ Sprint 3 - [Definição dos Requisitos](https://github.com/pokepark99/repo_M03/w
 Sprint 4 - [Planeamento de Projeto](https://github.com/pokepark99/repo_M03/wiki/Sprint-4-%E2%80%90-Planeamento-inicial-do-projeto) <br />
 Sprint 5 - [Dev Sprint](https://github.com/pokepark99/repo_M03/wiki/Sprint-5-%E2%80%90-Dev-Sprint) <br />
 Sprint 6 - [Dev Sprint](https://github.com/pokepark99/repo_M03/wiki/Sprint-6-%E2%80%90-Dev-Sprint) <br />
-Sprint 7 - <> <br />
+Sprint 7 - [Dev Sprint](https://github.com/pokepark99/repo_M03/wiki/Sprint-7-%E2%80%90-Dev-Sprint) <br />
