@@ -100,9 +100,9 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
       6. O sistema regista a alteração e atualiza as informações de disponibilidade dos quartos.<br>
     </td>
     <td>
-      A1: Se o responsável pela gestão de quartos tentar aceder sem autenticação, o sistema redireciona para a página de login.<br>
-      A2: Em caso de falha na atualização da disponibilidade, o sistema exibe uma mensagem de erro e oferece opções de correção.<br>
-      A3: Se o responsável selecionar um quarto que não existe, o sistema informa sobre a seleção inválida.<br>
+      B1: Se o responsável pela gestão de quartos tentar aceder sem autenticação, o sistema redireciona para a página de login.<br>
+      B2: Em caso de falha na atualização da disponibilidade, o sistema exibe uma mensagem de erro e oferece opções de correção.<br>
+      B3: Se o responsável selecionar um quarto que não existe, o sistema informa sobre a seleção inválida.<br>
     </td>
   </tr>
 </table>
