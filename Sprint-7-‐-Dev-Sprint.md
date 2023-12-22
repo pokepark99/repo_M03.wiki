@@ -81,6 +81,7 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 ## Use case: Realiza Check-In e Check-Out (UC1.05)
 
 ### Narrativa de C1.05
+
 <table border="1">
   <tr>
     <th>Fluxo Principal:</th>
@@ -88,22 +89,21 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
   </tr>
   <tr>
     <td>
-      1. O aluno executa o login na plataforma da residência universitária.<br>
-      2. O aluno acede à secção de check-in/check-out.<br>
-      3. O sistema exibe as opções para realizar check-in ou check-out.<br>
-      4. O aluno seleciona a opção desejada (check-in ou check-out).<br>
-      5. Em caso de check-in, o sistema regista a entrada do aluno na residência e atualiza o seu status para "presente".<br>
-      6. Em caso de check-out, o sistema regista a saída do aluno da residência e atualiza o seu status para "ausente".<br>
-      7. O aluno recebe uma notificação de confirmação após a conclusão bem-sucedida do check-in ou check-out.
+      1. O responsável pela gestão de quartos executa login.<br>
+      2. O responsável acede à secção de atualização de disponibilidade dos quartos.<br>
+      3. O sistema exibe a lista de quartos com informações sobre a ocupação e disponibilidade.<br>
+      4. O responsável seleciona um quarto para atualizar a disponibilidade.<br>
+      5. O responsável atualiza a disponibilidade do quarto, indicando se está disponível ou ocupado.<br>
+      6. O sistema regista a alteração e atualiza as informações de disponibilidade dos quartos.<br>
     </td>
     <td>
-      A1: Se o aluno não realizar o check-in dentro do prazo estipulado, o sistema notifica sobre a ausência de registo.<br>
-      A2: Em caso de erro durante o processo de check-in ou check-out, o sistema exibe uma mensagem de erro e oferece opções de correção.<br>
-      A3: Se o aluno tentar realizar check-out sem ter realizado previamente o check-in, o sistema notifica sobre a ordem incorreta das operações e sugere realizar primeiro o check-in.<br>
-      A4: Se o aluno ficar ausente por um período prolongado, o sistema pode enviar uma notificação para lembrá-lo de realizar o check-out e oferecer opções de extensão do período de estadia, se necessário.
+      A1: Se o responsável pela gestão de quartos tentar acessar sem autenticação, o sistema redireciona para a página de login.<br>
+      A2: Em caso de falha na atualização da disponibilidade, o sistema exibe uma mensagem de erro e oferece opções de correção.<br>
+      A3: Se o responsável selecionar um quarto que não existe, o sistema informa sobre a seleção inválida.<br>
     </td>
   </tr>
 </table>
+
 
 
 
