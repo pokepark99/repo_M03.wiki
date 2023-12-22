@@ -77,26 +77,37 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
    * Aluno recebe uma notificação de confirmação do cancelamento.
 
 
-## Use case: [Nome] (UC1.05)
 
-### Narrativa de Cx.xx
+## Use case: Realiza Check-In e Check-Out (UC1.05)
+
+### Narrativa de C1.05
 <table border="1">
   <tr>
-    <th>Fluxo Normal:</th>
+    <th>Fluxo Principal:</th>
     <th>Fluxos Alternativos:</th>
   </tr>
   <tr>
     <td>
-      . . .
+      1. O aluno executa o login na plataforma da residência universitária.<br>
+      2. O aluno acede à secção de check-in/check-out.<br>
+      3. O sistema exibe as opções para realizar check-in ou check-out.<br>
+      4. O aluno seleciona a opção desejada (check-in ou check-out).<br>
+      5. Em caso de check-in, o sistema regista a entrada do aluno na residência e atualiza o seu status para "presente".<br>
+      6. Em caso de check-out, o sistema regista a saída do aluno da residência e atualiza o seu status para "ausente".<br>
+      7. O aluno recebe uma notificação de confirmação após a conclusão bem-sucedida do check-in ou check-out.
     </td>
     <td>
-      . . .
+      A1: Se o aluno não realizar o check-in dentro do prazo estipulado, o sistema notifica sobre a ausência de registo.<br>
+      A2: Em caso de erro durante o processo de check-in ou check-out, o sistema exibe uma mensagem de erro e oferece opções de correção.<br>
+      A3: Se o aluno tentar realizar check-out sem ter realizado previamente o check-in, o sistema notifica sobre a ordem incorreta das operações e sugere realizar primeiro o check-in.<br>
+      A4: Se o aluno ficar ausente por um período prolongado, o sistema pode enviar uma notificação para lembrá-lo de realizar o check-out e oferecer opções de extensão do período de estadia, se necessário.
     </td>
   </tr>
 </table>
 
 
-### Users Stories para UCx.xx
+
+### Users Stories para UC1.05
 . . .
 
 
