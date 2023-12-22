@@ -125,24 +125,30 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
 ### Testes de Aceitação para US6.1a
 
- **1. Teste de Check-in Bem-Sucedido:**
-   * Aluna executa o login.
-   * Aluna acede à secção de check-in na plataforma.
-   * Aluna realiza o check-in, indicando a sua presença na residência.
-   * Verificar se o sistema regista corretamente o check-in.
-   * Confirmar se a atualização do status de presença da aluna é refletida.
+**1. Teste de Atualização Rápida de Disponibilidade:**
+   * Responsável pela gestão de quartos executa o login na plataforma.
+   * Acede à secção de gestão de disponibilidade de quartos.
+   * Atualiza a disponibilidade de um quarto específico de forma rápida.
+   * Verificar se o sistema regista corretamente a atualização.
+   * Recebe uma notificação de confirmação da atualização.
 
- **2. Teste de Check-in com Erro:**
-   * Aluna executa o login.
-   * Aluna acede à secção de check-in.
-   * Durante o processo de check-in, ocorre um erro.
-   * Verificar se o sistema exibe uma mensagem de erro.
-   * Oferecer opções de correção e de voltar a testar o check-in.
+**2. Teste de Histórico de Alterações na Disponibilidade:**
+   * Responsável pela gestão de quartos executa login na plataforma.
+   * Acede à secção de histórico de disponibilidade de quartos.
+   * Visualiza o histórico detalhado de alterações na disponibilidade dos quartos.
+   * Verificar se todas as alterações estão registadas e exibidas corretamente.
 
- **3. Teste de Check-in sem Login:**
-   * Aluna não autenticada tenta realizar o check-in.
-   * Verificar se o sistema redireciona para a página de login.
-   * Confirmar que o check-in não é permitido sem autenticação.
+**3. Teste de Notificações de Quartos Ocupados:**
+   * Responsável pela gestão de quartos realiza login na plataforma.
+   * Marca um quarto como ocupado na secção de gestão de disponibilidade.
+   * Verificar se o sistema emite automaticamente uma notificação de ocupação.
+   * Confirma se a notificação é recebida de forma adequada.
+
+**4. Teste de Sincronização Automática com Reservas:**
+   * Responsável pela gestão de quartos executa o login na plataforma.
+   * Atualiza a disponibilidade de um quarto na secção de gestão.
+   * Confirma se a alteração na disponibilidade está automaticamente sincronizada com as reservas existentes.
+   * Verificar se não há conflitos entre a disponibilidade atualizada e as reservas.
 
 
 ## Planeamento da Sprint
