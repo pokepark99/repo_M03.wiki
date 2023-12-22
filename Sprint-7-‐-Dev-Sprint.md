@@ -108,7 +108,19 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 
 
 ### Users Stories para UC1.05
-. . .
+
+**6.1a Registo de Check-in Eficiente:**
+    Como aluna, desejo realizar o check-in de forma eficiente na plataforma da residência universitária para garantir um processo rápido e sem complicações.
+   
+**6.1b Notificação de Ausência Prolongada:**
+    Como aluna, gostaria de receber notificações se esquecer de realizar o check-out dentro do prazo estipulado, para evitar inconvenientes relacionados à minha ausência prolongada.
+
+**6.1c Correção de Erros no Check-out:**
+    Como aluna, quero poder corrigir erros durante o processo de check-out, caso ocorram, garantindo que as informações sobre a minha presença na residência estejam sempre precisas.
+
+**6.1d Extensão de Período de Estadia:**
+    Como aluna, desejo receber notificações sobre a necessidade de realizar o check-out e, se necessário, estender o meu período de estadia diretamente na plataforma, proporcionando maior flexibilidade.
+
 
 
 ### Testes de Aceitação para USx.xx
