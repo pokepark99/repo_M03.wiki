@@ -27,12 +27,23 @@
 
 
 
-### Users Stories para UCx.x
+### Users Stories para UC1.2
 
-. . .
+**5.1a Consulta detalhes da candidatura e Submissão de Pedido de Estadia:**
+Como aluna, desejo poder consultar os detalhes da minha candidatura para acompanhar o processo. Além disso, quero submeter pedidos de estadia na plataforma da residência universitária, garantindo que as informações são corretas e que recebo confirmação da submissão.
+
+**5.1b Atualização de Informações do Pedido de Estadia:**
+Como aluna, gostaria de ter a opção de atualizar as informações do meu pedido de estadia após a submissão, assegurando que posso realizar ajustes conforme necessário e que o sistema regista corretamente as atualizações.
+
+**5.1c Notificação de Duplicidade do Pedido:**
+Como aluna, quero ser notificada caso um pedido de estadia já exista para o mesmo período e tipo, garantindo que posso rever ou atualizar o pedido existente para evitar redundâncias e facilitar o processo.
+
+**5.1d Cancelamento de Pedido de Estadia:**
+Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confirmação final, para casos de erro ou mudanças de planos. Quero receber confirmação do cancelamento por parte do sistema.
 
 
-### Testes de Aceitação para USx.xx
+
+### Testes de Aceitação para US5.1a
 . . .
 
 
