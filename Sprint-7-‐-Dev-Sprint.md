@@ -19,7 +19,7 @@
     </td>
     <td>
       A1: Em caso de erro durante a submissão do pedido, o sistema exibe uma mensagem de erro.<br>
-      A2: Se um pedido de estadia já existir para o mesmo período e tipo, o sistema notifica o aluno sobre a duplicidade. Sugere revisão ou atualização do pedido existente.<br>
+      A2: Se um pedido de estadia já existir para o mesmo período e tipo, o sistema notifica o aluno sobre a redundância. Sugere revisão ou atualização do pedido existente.<br>
       A3: O aluno tem a opção de cancelar o pedido antes da confirmação final. O sistema cancela o pedido e informa o aluno sobre a conclusão da ação.
     </td>
   </tr>
@@ -44,10 +44,40 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 
 
 ### Testes de Aceitação para US5.1a
-. . .
+
+ **1. Teste de Submissão Bem-Sucedida**
+   * Aluno executa o login na plataforma.
+   * Aluno acede à secção de submissão de pedidos de estadia.
+   * Aluno fornece as informações necessárias para o pedido de estadia (período, tipo, etc.).
+   * Aluno confirma o pedido.
+   * Verificar se o sistema regista corretamente o pedido, gerando um número de referência.
+   * Aluno recebe uma notificação de confirmação da submissão.
+
+ **2. Teste de Atualização de Informações do Pedido**
+   * Aluno executa o login na plataforma.
+   * Aluno acede à secção de submissão de pedidos de estadia.
+   * Aluno encontra um pedido de estadia previamente submetido.
+   * Aluno atualiza informações no pedido (por exemplo, o período desejado).
+   * Aluno confirma as atualizações.
+   * Verificar se o sistema regista corretamente as atualizações.
+   * Aluno recebe uma notificação de confirmação da atualização.
+
+ **3. Teste de Notificação de Redundância**
+   * Aluno executa o login na plataforma.
+   * Aluno tenta submeter um novo pedido de estadia para o mesmo período e tipo de estadia de um pedido existente.
+   * Verificar se o sistema notifica o aluno sobre a redundância.
+   * Sistema sugere revisão ou atualização do pedido existente.
+
+ **4. Teste de Cancelamento de Pedido**
+   * Aluno executa o login na plataforma.
+   * Aluno acede à secção de submissão de pedidos de estadia.
+   * Aluno encontra um pedido de estadia previamente submetido.
+   * Aluno opta por cancelar o pedido antes da confirmação final.
+   * Verificar se o sistema cancela o pedido.
+   * Aluno recebe uma notificação de confirmação do cancelamento.
 
 
-## Use case: [Nome] (UCx.xx)
+## Use case: [Nome] (UC1.05)
 
 ### Narrativa de Cx.xx
 <table border="1">
