@@ -78,7 +78,7 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 
 
 
-## Use case: Realiza Check-In e Check-Out (UC1.05)
+## Use case: Atualiza disponibilidade dos quartos (UC1.05)
 
 ### Narrativa de C1.05
 
