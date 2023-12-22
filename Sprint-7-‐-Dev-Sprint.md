@@ -109,17 +109,17 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 
 ### Users Stories para UC1.05
 
-**6.1a Registo de Check-in Eficiente:**
-    Como aluna, desejo realizar o check-in de forma eficiente na plataforma da residência universitária para garantir um processo rápido e sem complicações.
-   
-**6.1b Notificação de Ausência Prolongada:**
-    Como aluna, gostaria de receber notificações se esquecer de realizar o check-out dentro do prazo estipulado, para evitar inconvenientes relacionados à minha ausência prolongada.
+**6.1a Atualização Rápida de Disponibilidade:**
+Como responsável pela gestão de quartos, desejo poder atualizar a disponibilidade dos quartos de forma rápida e eficiente na plataforma, garantindo uma gestão ágil e precisa das informações de ocupação.
 
-**6.1c Correção de Erros no Check-out:**
-    Como aluna, quero poder corrigir erros durante o processo de check-out, caso ocorram, garantindo que as informações sobre a minha presença na residência estejam sempre precisas.
+**6.1b Histórico de Alterações na Disponibilidade:**
+Como responsável pela gestão de quartos, quero visualizar um histórico detalhado de alterações na disponibilidade dos quartos ao longo do tempo, possibilitando uma análise completa das mudanças realizadas.
 
-**6.1d Extensão de Período de Estadia:**
-    Como aluna, desejo receber notificações sobre a necessidade de realizar o check-out e, se necessário, estender o meu período de estadia diretamente na plataforma, proporcionando maior flexibilidade.
+**6.1c Notificações de Quartos Ocupados:**
+Como responsável pela gestão de quartos, gostaria de receber notificações automáticas quando um quarto for marcado como ocupado, permitindo uma resposta rápida para consultas ou solicitações.
+
+**6.1d Sincronização Automática com Reservas:**
+Como responsável pela gestão de quartos, desejo que as atualizações de disponibilidade estejam automaticamente sincronizadas com as reservas existentes, evitando conflitos e garantindo uma visão consistente do estado dos quartos.
 
 
 
