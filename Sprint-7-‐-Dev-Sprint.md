@@ -123,8 +123,27 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 
 
 
-### Testes de Aceitação para USx.xx
-. . .
+### Testes de Aceitação para US6.1a
+
+ **1. Teste de Check-in Bem-Sucedido:**
+   * Aluna executa o login.
+   * Aluna acede à secção de check-in na plataforma.
+   * Aluna realiza o check-in, indicando a sua presença na residência.
+   * Verificar se o sistema regista corretamente o check-in.
+   * Confirmar se a atualização do status de presença da aluna é refletida.
+
+ **2. Teste de Check-in com Erro:**
+   * Aluna executa o login.
+   * Aluna acede à secção de check-in.
+   * Durante o processo de check-in, ocorre um erro.
+   * Verificar se o sistema exibe uma mensagem de erro.
+   * Oferecer opções de correção e de voltar a testar o check-in.
+
+ **3. Teste de Check-in sem Login:**
+   * Aluna não autenticada tenta realizar o check-in.
+   * Verificar se o sistema redireciona para a página de login.
+   * Confirmar que o check-in não é permitido sem autenticação.
+
 
 ## Planeamento da Sprint
 
