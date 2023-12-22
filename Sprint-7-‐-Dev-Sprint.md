@@ -47,36 +47,37 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
 
 ### Testes de Aceitação para US5.1a
 
- **1. Teste de Submissão Bem-Sucedida**
-   * Aluno executa o login na plataforma.
-   * Aluno acede à secção de submissão de pedidos de estadia.
-   * Aluno fornece as informações necessárias para o pedido de estadia (período, tipo, etc.).
-   * Aluno confirma o pedido.
-   * Verificar se o sistema regista corretamente o pedido, gerando um número de referência.
-   * Aluno recebe uma notificação de confirmação da submissão.
+ **1. Teste de Aprovação Bem-Sucedida:**
+   * Administrador executa o login na plataforma.
+   * Administrador acede à secção de aprovação de pedidos de estadia.
+   * Sistema apresenta os pedidos pendentes de aprovação.
+   * Administrador aprova um pedido de estadia.
+   * Verificar se o sistema regista corretamente a aprovação, gerando um número de referência.
+   * Administrador recebe uma notificação de confirmação da aprovação do pedido.
 
- **2. Teste de Atualização de Informações do Pedido**
-   * Aluno executa o login na plataforma.
-   * Aluno acede à secção de submissão de pedidos de estadia.
-   * Aluno encontra um pedido de estadia previamente submetido.
-   * Aluno atualiza informações no pedido (por exemplo, o período desejado).
-   * Aluno confirma as atualizações.
-   * Verificar se o sistema regista corretamente as atualizações.
-   * Aluno recebe uma notificação de confirmação da atualização.
+ **2. Teste de Notificação de Pedidos Pendentes:**
+   * Administrador executa o login na plataforma.
+   * Administrador recebe uma notificação sobre pedidos de estadia pendentes.
+   * Administrador acede à secção de aprovação de pedidos de estadia.
+   * Verificar se a lista de pedidos pendentes está disponível para análise.
+   * Administrador aprova um pedido de estadia.
+   * Verificar se o sistema regista corretamente a aprovação, gerando um número de referência.
 
- **3. Teste de Notificação de Redundância**
-   * Aluno executa o login na plataforma.
-   * Aluno tenta submeter um novo pedido de estadia para o mesmo período e tipo de estadia de um pedido existente.
-   * Verificar se o sistema notifica o aluno sobre a redundância.
-   * Sistema sugere revisão ou atualização do pedido existente.
+ **3. Teste de Revisão Detalhada de Pedidos:**
+   * Administrador executa o login na plataforma.
+   * Administrador acede à secção de aprovação de pedidos de estadia.
+   * Sistema apresenta detalhes específicos de um pedido de estadia.
+   * Administrador analisa as informações, como período desejado e tipo de estadia.
+   * Administrador aprova o pedido.
+   * Verificar se o sistema regista corretamente a aprovação, gerando um número de referência.
 
- **4. Teste de Cancelamento de Pedido**
-   * Aluno executa o login na plataforma.
-   * Aluno acede à secção de submissão de pedidos de estadia.
-   * Aluno encontra um pedido de estadia previamente submetido.
-   * Aluno opta por cancelar o pedido antes da confirmação final.
-   * Verificar se o sistema cancela o pedido.
-   * Aluno recebe uma notificação de confirmação do cancelamento.
+ **4. Teste de Registo Detalhado de Aprovações:**
+   * Administrador executa o login na plataforma.
+   * Administrador acede à secção de histórico de aprovações.
+   * Sistema exibe uma lista detalhada de todas as aprovações anteriores.
+   * Administrador verifica se as informações são precisas, incluindo números de referência.
+   * Administrador aprova um novo pedido de estadia.
+   * Verificar se o sistema regista corretamente a nova aprovação, gerando um número de referência adicional.
 
 
 
