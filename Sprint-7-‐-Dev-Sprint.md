@@ -236,4 +236,4 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
   ## Diagrama de Sequencia
 
-  ## Diagrama de Classe Completado
+  ## Diagrama de Classes Completo
