@@ -148,7 +148,7 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
 ## Planeamento da Sprint
 
 <table border="1">
- <tr> 
+  <tr>
     <th>UC</th>
     <th>User Story</th>
     <th>Fluxos</th>
@@ -156,34 +156,63 @@ Como aluna, desejo ter a opção de cancelar um pedido de estadia antes da confi
     <th> 7th SB</th>
   </tr>
   <tr>
-    <td>Cx.xx</td>
-    <td>x.xx</td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
- <tr>
-    <td>Cx.xx</td>
-    <td>x.xx</td>
-    <td> </td>
-    <td> </td>
+    <td>C1.02</td>
+    <td>5.1a</td>
+    <td>FN, A1, A2, A3</td>
+    <td>5d</td>
     <td> </td>
   </tr>
   <tr>
-    <td>Cx.xx</td>
-    <td>x.xx</td>
-    <td> </td>
-    <td> </td>
+    <td>C1.02</td>
+    <td>5.1b</td>
+    <td>FN</td>
+    <td>3d</td>
     <td> </td>
   </tr>
   <tr>
-    <td>Cx.xx</td>
-    <td>x.xx</td>
-    <td> </td>
-    <td> </td>
+    <td>C1.02</td>
+    <td>5.1c</td>
+    <td>FN</td>
+    <td>2d</td>
     <td> </td>
   </tr>
-  </table>
+  <tr>
+    <td>C1.02</td>
+    <td>5.1d</td>
+    <td>FN</td>
+    <td>3d</td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>C1.05</td>
+    <td>6.1a</td>
+    <td>FN, B1, B2, B3</td>
+    <td>6d</td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>C1.05</td>
+    <td>6.1b</td>
+    <td>FN</td>
+    <td>2d</td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>C1.05</td>
+    <td>6.1c</td>
+    <td>FN</td>
+    <td>3d</td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>C1.05</td>
+    <td>6.1d</td>
+    <td>FN</td>
+    <td>3d</td>
+    <td> </td>
+  </tr>
+</table>
+
 
   ## Interface Mockups
 
