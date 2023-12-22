@@ -166,56 +166,56 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
   </tr>
   <tr>
     <td>C1.02</td>
-    <td>6.1a</td>
+    <td>5.1a</td>
     <td>FN, A1, A2, A3</td>
     <td>5d</td>
     <td>X</td>
   </tr>
   <tr>
     <td>C1.02</td>
-    <td>6.1b</td>
+    <td>5.1b</td>
     <td>FN</td>
     <td>3d</td>
     <td></td>
   </tr>
   <tr>
     <td>C1.02</td>
-    <td>6.1c</td>
+    <td>5.1c</td>
     <td>FN</td>
     <td>2d</td>
     <td></td>
   </tr>
   <tr>
     <td>C1.02</td>
-    <td>6.1d</td>
+    <td>5.1d</td>
     <td>FN</td>
     <td>3d</td>
     <td></td>
   </tr>
   <tr>
     <td>C1.05</td>
-    <td>5.1a</td>
+    <td>6.1a</td>
     <td>FN, B1, B2, B3</td>
     <td>6d</td>
     <td>X</td>
   </tr>
   <tr>
     <td>C1.05</td>
-    <td>5.1b</td>
+    <td>6.1b</td>
     <td>FN</td>
     <td>2d</td>
     <td></td>
   </tr>
   <tr>
     <td>C1.05</td>
-    <td>5.1c</td>
+    <td>6.1c</td>
     <td>FN</td>
     <td>3d</td>
     <td>X</td>
   </tr>
   <tr>
     <td>C1.05</td>
-    <td>5.1d</td>
+    <td>6.1d</td>
     <td>FN</td>
     <td>3d</td>
     <td></td>
