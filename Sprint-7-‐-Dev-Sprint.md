@@ -1,6 +1,6 @@
 # Dev Sprint
 
-## Use case: Submissão de Pedido de Estadia (UC1.02)
+## Use case: Aprova os pedidos de estadias (UC1.02)
 
 ### Narrativa de C1.02
 <table border="1">
@@ -11,19 +11,21 @@
   <tr>
     <td>
       1. O aluno executa login.<br>
-      2. O aluno acede à secção de submissão de pedidos de estadia.<br>
-      3. O sistema orienta o aluno na criação do pedido, solicitando informações tal como o período desejado e o tipo de estadia.<br>
-      4. O aluno confirma o pedido.<br>
-      5. O sistema regista o pedido de estadia do aluno, gerando um número de referência.<br>
-      6. O aluno recebe uma notificação de confirmação de submissão do pedido.
+      2. O aluno acede à secção de aprovação de pedidos de estadia.<br>
+      3. O sistema apresenta os pedidos pendentes de aprovação, mostrando informações como período desejado e tipo de estadia.<br>
+      4. O aluno analisa os detalhes do pedido.<br>
+      5. O aluno aprova o pedido de estadia.<br>
+      6. O sistema regista a aprovação, gerando um número de referência.<br>
+      7. O aluno recebe uma notificação de confirmação da aprovação do pedido.
     </td>
     <td>
-      A1: Em caso de erro durante a submissão do pedido, o sistema exibe uma mensagem de erro.<br>
-      A2: Se um pedido de estadia já existir para o mesmo período e tipo, o sistema notifica o aluno sobre a redundância. Sugere revisão ou atualização do pedido existente.<br>
-      A3: O aluno tem a opção de cancelar o pedido antes da confirmação final. O sistema cancela o pedido e informa o aluno sobre a conclusão da ação.
+      A1: Em caso de erro durante a aprovação do pedido, o sistema exibe uma mensagem de erro.<br>
+      A2: Se um pedido de estadia já estiver aprovado para o mesmo período e tipo, o sistema notifica o aluno sobre a redundância. Sugere revisão ou atualização do pedido existente.<br>
+      A3: O aluno tem a opção de cancelar a aprovação antes da confirmação final. O sistema cancela a aprovação e informa o aluno sobre a conclusão da ação.
     </td>
   </tr>
 </table>
+
 
 
 
