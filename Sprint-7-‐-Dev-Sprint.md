@@ -27,8 +27,6 @@
 </table>
 
 
-
-
 ### Users Stories para UC1.2
 
 **5.1a Aprovação Rápida de Pedidos:**
@@ -42,7 +40,6 @@ Como administrador da residência, quero poder visualizar detalhes específicos 
 
 **5.1d Registo Detalhado de Aprovações:**
 Como administrador da residência, desejo que o sistema registe de forma detalhada todas as aprovações de pedidos de estadia, gerando números de referência para rastreabilidade e registro eficiente.
-
 
 
 ### Testes de Aceitação para US5.1a
@@ -80,7 +77,6 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
    * Verificar se o sistema regista corretamente a nova aprovação, gerando um número de referência adicional.
 
 
-
 ## Use case: Atualiza disponibilidade dos quartos (UC1.05)
 
 ### Narrativa de C1.05
@@ -92,17 +88,17 @@ Como administrador da residência, desejo que o sistema registe de forma detalha
   </tr>
   <tr>
     <td>
-      1. O responsável pela gestão de quartos executa login.<br>
-      2. O responsável acede à secção de atualização de disponibilidade dos quartos.<br>
+      1. O rececionista executa login.<br>
+      2. O rececionista acede à secção de atualização de disponibilidade dos quartos.<br>
       3. O sistema exibe a lista de quartos com informações sobre a ocupação e disponibilidade.<br>
-      4. O responsável seleciona um quarto para atualizar a disponibilidade.<br>
-      5. O responsável atualiza a disponibilidade do quarto, indicando se está disponível ou ocupado.<br>
+      4. O rececionista seleciona um quarto para atualizar a disponibilidade.<br>
+      5. O rececionista atualiza a disponibilidade do quarto, indicando se está disponível ou ocupado.<br>
       6. O sistema regista a alteração e atualiza as informações de disponibilidade dos quartos.<br>
     </td>
     <td>
-      B1: Se o responsável pela gestão de quartos tentar aceder sem autenticação, o sistema redireciona para a página de login.<br>
+      B1: Se o rececionista tentar aceder sem autenticação, o sistema redireciona para a página de login.<br>
       B2: Em caso de falha na atualização da disponibilidade, o sistema exibe uma mensagem de erro e oferece opções de correção.<br>
-      B3: Se o responsável selecionar um quarto que não existe, o sistema informa sobre a seleção inválida.<br>
+      B3: Se o rececionista selecionar um quarto que não existe, o sistema informa sobre a seleção inválida.<br>
     </td>
   </tr>
 </table>
