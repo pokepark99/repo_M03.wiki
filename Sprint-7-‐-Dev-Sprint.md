@@ -10,11 +10,11 @@
   </tr>
   <tr>
     <td>
-      1. O aluno executa login.<br>
-      2. O aluno acede à secção de aprovação de pedidos de estadia.<br>
+      1. O rececionista executa login.<br>
+      2. O rececionista acede à secção de aprovação de pedidos de estadia.<br>
       3. O sistema apresenta os pedidos pendentes de aprovação, mostrando informações como período desejado e tipo de estadia.<br>
-      4. O aluno analisa os detalhes do pedido.<br>
-      5. O aluno aprova o pedido de estadia.<br>
+      4. O rececionista analisa os detalhes do pedido.<br>
+      5. O rececionista aprova o pedido de estadia.<br>
       6. O sistema regista a aprovação, gerando um número de referência.<br>
       7. O aluno recebe uma notificação de confirmação da aprovação do pedido.
     </td>
