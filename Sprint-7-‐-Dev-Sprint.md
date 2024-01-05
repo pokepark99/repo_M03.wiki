@@ -224,7 +224,7 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
   ### Mockup para UC1.02
   Aprova os pedidos de estadias
-  ![UC1.02](Mockuo UC1.02.png)
+  ![UC1.02](image-1.png)
 
   ### Mockup para UC1.05
  Atualiza disponibilidade dos quartos
