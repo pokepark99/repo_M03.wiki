@@ -224,11 +224,13 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
   ### Mockup para UC1.02
   Aprova os pedidos de estadias
-  ![UC1.02](image-1.png)
+  
+  ![UC1.02](UC1.02.png)
 
   ### Mockup para UC1.05
  Atualiza disponibilidade dos quartos
-![UC1.05](<Mockup UC1.05.png>)
+
+![UC1.05](UC1.05.png)
 
   ## Diagrama de Sequência para UC1.02
 ![image](https://github.com/pokepark99/repo_M03/assets/120483565/72d27a40-c6ae-422a-b1fd-b7ff8ceb8c27)
