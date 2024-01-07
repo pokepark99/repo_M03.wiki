@@ -141,7 +141,8 @@
 
   ### Mockup para UC1.04
   Gere check-in e check-out(pedidos de check-in/check-out)
-!![UC1.04](UC1.04.png)
+
+![UC1.04](UC1.04.png)
 
   ### Mockup para UC1.07
   Faz Pedidos de Estadia
