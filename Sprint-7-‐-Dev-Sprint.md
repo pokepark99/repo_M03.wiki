@@ -237,4 +237,5 @@ Como responsável pela gestão de quartos, desejo que as atualizações de dispo
 
 
   ## Diagrama de Classes Completo
-  ![Diagrama de classes](<Dig.Classes completo.png>)
+  
+![Dig.Classes](DigClasses.png)
