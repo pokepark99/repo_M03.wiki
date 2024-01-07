@@ -197,10 +197,12 @@
 
   ### Mockup para UC1.01
   Consulta detalhes da candidatura
+  
   ![UC1.01](UC1.01.png)
 
   ### Mockup para UC1.09
   Faz pagamentos mensais
+
   ![UC1.09](UC1.09.png)
 
   ## Diagrama de Sequencia para UC1.01
