@@ -141,16 +141,13 @@
 
   ### Mockup para UC1.04
   Gere check-in e check-out(pedidos de check-in/check-out)
-![Alt text](image-29.png)
+!![UC1.04](UC1.04.png)
 
   ### Mockup para UC1.07
   Faz Pedidos de Estadia
 
-  ![Alt text](image-28.png)
-
-
-
-
+![UC1.07](UC1.07.png)
+  
   ## Diagrama de Estados para Pedido Estadia
 
 O pedido de estadia pode ter diferentes estados como podemos ver no diagrama a seguir.
