@@ -1,7 +1,7 @@
 # Definição do Negócio  
 
 
-## Modelagem dos Processos de Negócios e suas Defenição
+## Modelagem dos Processos de Negócios e suas Definições
 
 ![Alt text](image-17.png)
 Neste primeiro diagrama o processo inicia-se com o pedido de candidatura do aluno, onde passará para a verficação dos respetivos dados da candidatura. Quando o rececionista acaba de verificar os dados, ele ou aceita os dados, caso esteja tudo correto com eles, ou nao aceita caso haja algum erro.Caso haja algum erro, o pedido é negado e o aluno tem a opção de modificá-lo ou não, caso queira ele altera os dados e ele é enviado de novo para a verificação dos dados. Se ele aceitar os dados, passa para a verificação disponibilidade dos quartos. Se estiver tudo confirmado(ou seja, dados e quartos disponiveis confirmados) o rececionista regista o aluno, arquiva o processo de candidatura e o aluno recebe uma notificação que o seu pedido foi aceite.Caso ele nao confirme(houve algum problema com a associação aos quartos) ele indica o motivo e termina o processo.
@@ -31,11 +31,11 @@ Diagrama UML que representa as entidades do negócio.
 * **Aluno:** Representa o aluno que vai alugar um quarto na residência.
 * **Candidatura de estadia:** O pedido que indica quando e por quanto tempo o aluno quer alugar um quarto na residência. Este pedido precisa de ser aprovado.
 * **Check-in:** Feito depois de um pedido de estadia ser aprovado. Feito pelo aluno antes do primeiro dia da estadia.
-* **Check-out:** Feito pelo aluno quando ele quisar acabar com a estadia. Pode ser feito antes da data final da estadia.
+* **Check-out:** Feito pelo aluno quando ele quiser acabar com a estadia. Pode ser feito antes da data final da estadia.
 * **Quarto:** Indica o quarto reservado do aluno. Cada aluno só pode reservar um quarto de cada vez. 
 * **Pedido de Limpeza ou Lavandaria:** Um pedido feito pelos alunos para lavandaria ou limpeza do seu quarto. Este pedido precisa de ser aprovado.
 * **Serviço de Limpeza:** Indica o estado do pedido de limpeza. 
-* **Funcionário:** Indica o funcionário de limpeza relacionado a um serviço. Cada funcionário pode ser responsavel por mais do que um serviço.
+* **Funcionário:** Indica o funcionário de limpeza relacionado a um serviço. Cada funcionário pode ser responsável por mais do que um serviço.
 
 
 
